@@ -46,7 +46,7 @@ Ikke gjennomfør alle oppgavene mekanisk. Bruk elevens svar til å velge dybde. 
 
 ## Løsningsforslag – nye oppgaver
 
-### 3.3.1 – Skjæringspunkt mellom en parabel og en rett linje
+### Løsning – skjæringspunkt mellom en parabel og en rett linje
 
 Vi har
 
@@ -57,13 +57,11 @@ f(x)=x^2-4,\qquad g(x)=2x-4.
 Skjæringspunktene finnes ved å sette funksjonene lik hverandre:
 
 \[
-x^2-4=2x-4
-\]
-\[
-x^2-2x=0
-\]
-\[
-x(x-2)=0.
+\begin{aligned}
+x^2-4&=2x-4\\
+x^2-2x&=0\\
+x(x-2)&=0.
+\end{aligned}
 \]
 
 Dermed er \(x=0\) eller \(x=2\).
@@ -71,11 +69,15 @@ Dermed er \(x=0\) eller \(x=2\).
 For \(x=0\): \(f(0)=g(0)=-4\).  
 For \(x=2\): \(f(2)=g(2)=0\).
 
-**Svar:** Skjæringspunktene er \((0,-4)\) og \((2,0)\).
+**Svar:**
+
+\[
+\underline{\underline{(0,-4)\text{ og }(2,0)}}
+\]
 
 Grafisk skal eleven se de samme punktene. Kontroller at x- og y-aksen har samme visuelle målestokk.
 
-### 3.3.2 – Finn et nullpunkt med Python
+### Løsning – numerisk nullpunktssøk med Python
 
 Løkka fortsetter mens produktet \(f(a)\cdot f(a+0.01)\) er positivt. Det betyr at de to funksjonsverdiene har samme fortegn. Når produktet blir null eller negativt, har programmet funnet et punkt der funksjonen er null eller et intervall der fortegnet skifter.
 
