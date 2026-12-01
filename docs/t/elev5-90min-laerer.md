@@ -83,11 +83,11 @@ Løkka fortsetter mens produktet \(f(a)\cdot f(a+0.01)\) er positivt. Det betyr 
 
 Omtrentlige intervaller med steglengde 0,01:
 
-- Start \(a=-1\): intervallet \([-0.68,-0.67]\).
-- Start \(a=0\): intervallet \([0.76,0.77]\).
-- Start \(a=3\): intervallet \([3.91,3.92]\).
+- Start \(a=-1\): intervallet \([-0.66,-0.65]\).
+- Start \(a=0\): intervallet \([0.78,0.79]\).
+- Start \(a=3\): intervallet \([3.86,3.87]\).
 
-De tilhørende nullpunktene er omtrent \(-0.678\), \(0.765\) og \(3.913\).
+De tilhørende nullpunktene er omtrent \(-0.6554\), \(0.7892\) og \(3.8662\).
 
 **Viktig presisering:** Metoden finner første fortegnendring fra valgt startverdi. Den finner ikke alle nullpunktene i ett kjør. Hvis funksjonen berører x-aksen uten å skifte fortegn, kan denne testen også overse nullpunktet.
 
