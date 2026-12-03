@@ -383,6 +383,87 @@
       curves: [{ fn: x => (x - 1) * (x - 1) + 2, from: -2.7, to: 4.7, color: COLORS.curve, width: 2.8 }],
       points: [{ x: -1, y: 6, label: "A(−1, 6)", dx: -72, dy: -12 }, { x: 1, y: 2, label: "B(1, 2)", dx: 12, dy: 18 }, { x: 3, y: 6, label: "C(3, 6)", dx: 12, dy: -12 }]
     },
+    linearRead: {
+      title: "Lineær funksjon f(x) = 2x + 1",
+      description: "Rett linje med markerte punkter (2, 5) og (3, 7), brukt til å lese av y fra x og x fra y.",
+      aspect: "square", x: [-4, 4], y: [-7, 10], grid: true, ticks: true, tickStepX: 1, tickStepY: 1,
+      curves: [{ fn: x => 2*x+1, from: -4, to: 4, color: COLORS.curve, width: 2.8 }],
+      guides: [{x1:2,y1:0,x2:2,y2:5,dash:"4 4"},{x1:0,y1:5,x2:2,y2:5,dash:"4 4"},{x1:0,y1:7,x2:3,y2:7,dash:"4 4"},{x1:3,y1:0,x2:3,y2:7,dash:"4 4"}],
+      points: [{x:2,y:5,label:"(2, 5)",dx:10,dy:18},{x:3,y:7,label:"(3, 7)",dx:-72,dy:-12}]
+    },
+    quadraticRead: {
+      title: "Parabel g(x) = x² − 2x − 3",
+      description: "Parabel med nullpunktene minus 1 og 3 og bunnpunkt (1, minus 4).",
+      aspect: "square", x: [-3, 5], y: [-5, 8], grid: true, ticks: true, tickStepX: 1, tickStepY: 1,
+      curves: [{fn:x=>x*x-2*x-3,from:-2.8,to:4.8,color:COLORS.curve,width:2.8}],
+      points: [{x:-1,y:0,label:"(−1, 0)",dx:-68,dy:-12},{x:3,y:0,label:"(3, 0)",dx:10,dy:-12},{x:1,y:-4,label:"B(1, −4)",dx:10,dy:18}]
+    },
+    cubicRead: {
+      title: "Tredjegradsfunksjon h(x) = x³ − 3x",
+      description: "Tredjegradsfunksjon med nullpunktene minus kvadratroten av 3, null og kvadratroten av 3.",
+      aspect: "square", x: [-2.5, 2.5], y: [-5, 5], grid: true, ticks: true, tickStepX: 1, tickStepY: 1,
+      curves: [{fn:x=>x*x*x-3*x,from:-2.2,to:2.2,color:COLORS.curve,width:2.8}]
+    },
+    linearFamily: {
+      title: "Lineære funksjoner med ulike stigningstall",
+      description: "Tre rette linjer som viser positivt, negativt og null stigningstall.",
+      aspect: "square", x: [-4, 4], y: [-6, 7], grid: true, ticks: true, tickStepX: 1, tickStepY: 1,
+      curves: [
+        {fn:x=>x+1,from:-4,to:4,color:COLORS.curve,width:2.7},
+        {fn:x=>-0.7*x+2,from:-4,to:4,color:COLORS.secondary,width:2.7},
+        {fn:()=>-2,from:-4,to:4,color:COLORS.accent,width:2.7}
+      ]
+    },
+    quadraticDirection: {
+      title: "Parabler som vender oppover og nedover",
+      description: "En parabel som vender oppover med bunnpunkt og en som vender nedover med toppunkt.",
+      aspect: "square", x: [-3, 3], y: [-5, 5], grid: true, ticks: true, tickStepX: 1, tickStepY: 1,
+      curves: [
+        {fn:x=>x*x-2,from:-2.5,to:2.5,color:COLORS.curve,width:2.7},
+        {fn:x=>-x*x+2,from:-2.5,to:2.5,color:COLORS.secondary,width:2.7}
+      ],
+      points: [{x:0,y:-2,label:"Bunnpunkt",dx:10,dy:18},{x:0,y:2,label:"Toppunkt",dx:10,dy:-12}]
+    },
+    cubicDirection: {
+      title: "Tredjegradsfunksjoner med ulikt fortegn på x³-leddet",
+      description: "En tredjegradskurve går ned mot venstre og opp mot høyre, den andre går opp mot venstre og ned mot høyre.",
+      aspect: "square", x: [-2.5, 2.5], y: [-9, 9], grid: true, ticks: true, tickStepX: 1, tickStepY: 3,
+      curves: [
+        {fn:x=>x*x*x,from:-2.05,to:2.05,color:COLORS.curve,width:2.7},
+        {fn:x=>-x*x*x,from:-2.05,to:2.05,color:COLORS.secondary,width:2.7}
+      ]
+    },
+    cubicThreeRoots: {
+      title: "Tredjegradsfunksjon f(x) = x³ − 4x",
+      description: "Tredjegradsfunksjon med nullpunktene minus 2, 0 og 2.",
+      aspect: "square", x: [-3, 3], y: [-6, 6], grid: true, ticks: true, tickStepX: 1, tickStepY: 2,
+      curves: [{fn:x=>x*x*x-4*x,from:-2.7,to:2.7,color:COLORS.curve,width:2.8}],
+      points: [{x:-2,y:0,label:"−2",dx:-18,dy:-12},{x:0,y:0,label:"0",dx:10,dy:18},{x:2,y:0,label:"2",dx:10,dy:-12}]
+    },
+    intersectionLineParabola: {
+      title: "Skjæringspunkt mellom f(x) = x² − 1 og g(x) = x + 1",
+      description: "En parabel og en rett linje skjærer hverandre i punktene (minus 1, 0) og (2, 3).",
+      aspect: "square", x: [-3, 4], y: [-3, 7], grid: true, ticks: true, tickStepX: 1, tickStepY: 1,
+      curves: [
+        {fn:x=>x*x-1,from:-2.5,to:3.5,color:COLORS.curve,width:2.8},
+        {fn:x=>x+1,from:-3,to:4,color:COLORS.secondary,width:2.8}
+      ],
+      points: [{x:-1,y:0,label:"(−1, 0)",dx:-65,dy:18},{x:2,y:3,label:"(2, 3)",dx:10,dy:-12}]
+    },
+    ballModel: {
+      title: "Høyden til en ball h(t) = −5t² + 20t",
+      description: "En parabel med nullpunktene 0 og 4 sekunder og toppunktet (2, 20).",
+      aspect: "wide", x: [0, 4.5], y: [0, 23], grid: true, ticks: true, tickStepX: 0.5, tickStepY: 5,
+      curves: [{fn:t=>-5*t*t+20*t,from:0,to:4,color:COLORS.curve,width:2.8}],
+      points: [{x:0,y:0,label:"Start",dx:8,dy:-12},{x:2,y:20,label:"(2, 20)",dx:10,dy:-12},{x:4,y:0,label:"Treffer bakken",dx:-98,dy:-12}]
+    },
+    quadraticSign: {
+      title: "Fortegnet til f(x) = x² − 4x + 3",
+      description: "Parabelen krysser x-aksen ved 1 og 3 og ligger under aksen mellom nullpunktene.",
+      aspect: "square", x: [-2, 6], y: [-2, 9], grid: true, ticks: true, tickStepX: 1, tickStepY: 1,
+      curves: [{fn:x=>x*x-4*x+3,from:-1.5,to:5.5,color:COLORS.curve,width:2.8}],
+      points: [{x:1,y:0,label:"1",dx:-12,dy:-12},{x:3,y:0,label:"3",dx:10,dy:-12}]
+    }
   };
 
   function svgElement(name, attrs = {}, textContent = null) {
