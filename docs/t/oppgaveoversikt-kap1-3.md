@@ -8,8 +8,6 @@
 
 | Kilde | Omfang | Status |
 |---|---:|---|
-| `tentamen-kap1-3-elev.md` | 31 oppgaver | Elevversjon kontrollert |
-| `tentamen-kap1-3-laerer.md` | De samme 31 oppgavene + 31 fasitblokker | Oppgavetekst og ID-er samsvarer nøyaktig med elevversjonen |
 | `kapittel-2-algebra.md` | 9 oppgavegrupper | Alle 9 har fasitblokk |
 | `blandede-oppgaver-algebra.md` | 48 oppgaver | Fasit fordelt på fire nivåblokker |
 | Tidligere oppgaver laget i chat (26.11) | Historisk sett omtalt som 22 oppgaver | Temaer er gjenfunnet, men fullstendige originaltekster/ID-er er ikke rekonstruert her. Ikke tell disse som 22 nye oppgaver før de er sammenlignet mot filene over. |
@@ -25,7 +23,9 @@ Tre PDF-er finnes i filbiblioteket:
 
 Dette er løsningsforslag, ikke komplette oppgavetekster. De kan brukes til å kontrollere metoder og svar, men vi kan ikke koble hvert enkelt læreboksvar til et bestemt oppgavenummer uten originaloppgavene fra læreboka. Ingen slik kobling er derfor funnet på.
 
-## 2. Pilotsettet – 31 oppgaver
+## 2. Historisk pilotsett – 31 oppgaver
+
+Pilotheftene er tatt ut av boknavigasjonen. Oppgavene må faglig gjennomgås og fordeles inn i de ordinære kapittelstrukturene; de skal ikke lenger publiseres som separate elev- og lærerhefter.
 
 Vanskelighetsgrad er foreløpig vurdert pedagogisk: **G** = grunnleggende, **M** = middels, **U** = utfordrende. Det er ikke en karakterprognose.
 
