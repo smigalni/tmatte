@@ -31,6 +31,16 @@
 
 <div class="chapter-feature">
   <div>
+    <span class="course-tag">KAPITTEL 1</span>
+    <h3>Tall</h3>
+    <p>Tallmengder, intervaller, potenser, røtter, primtall, figurtall og enkel programmering.</p>
+    <p><strong><a href="t/kapittel-1-tall.md">Gå til kapittel 1 →</a></strong></p>
+  </div>
+  <div class="chapter-formula">\\(\\mathbb N\\subset\\mathbb Z\\)</div>
+</div>
+
+<div class="chapter-feature">
+  <div>
     <span class="course-tag">KAPITTEL 2</span>
     <h3>Algebra</h3>
     <p>Samle ledd, regne med parenteser, bruke kvadratsetningene, faktorisere og forenkle algebraiske brøkuttrykk.</p>
