@@ -383,6 +383,20 @@
       curves: [{ fn: x => (x - 1) * (x - 1) + 2, from: -2.7, to: 4.7, color: COLORS.curve, width: 2.8 }],
       points: [{ x: -1, y: 6, label: "A(−1, 6)", dx: -72, dy: -12 }, { x: 1, y: 2, label: "B(1, 2)", dx: 12, dy: 18 }, { x: 3, y: 6, label: "C(3, 6)", dx: 12, dy: -12 }]
     },
+    directProportion: {
+      title: "Proporsjonal sammenheng y = 3x",
+      description: "Rett linje gjennom origo med punktene (1, 3), (2, 6) og (3, 9).",
+      aspect: "square", x: [0, 4], y: [0, 12], grid: true, ticks: true, tickStepX: 1, tickStepY: 3,
+      curves: [{fn:x=>3*x,from:0,to:4,color:COLORS.curve,width:2.8}],
+      points: [{x:1,y:3,label:"(1, 3)",dx:10,dy:-12},{x:2,y:6,label:"(2, 6)",dx:10,dy:-12},{x:3,y:9,label:"(3, 9)",dx:10,dy:-12}]
+    },
+    inverseProportion: {
+      title: "Omvendt proporsjonal sammenheng y = 12/x",
+      description: "Krum graf med punktene (1, 12), (2, 6), (3, 4) og (6, 2).",
+      aspect: "square", x: [0, 7], y: [0, 14], grid: true, ticks: true, tickStepX: 1, tickStepY: 2,
+      curves: [{fn:x=>12/x,from:0.86,to:7,color:COLORS.secondary,width:2.8}],
+      points: [{x:1,y:12,label:"(1, 12)",dx:10,dy:-12},{x:2,y:6,label:"(2, 6)",dx:10,dy:-12},{x:3,y:4,label:"(3, 4)",dx:10,dy:-12},{x:6,y:2,label:"(6, 2)",dx:10,dy:-12}]
+    },
     linearRead: {
       title: "Lineær funksjon f(x) = 2x + 1",
       description: "Rett linje med markerte punkter (2, 5) og (3, 7), brukt til å lese av y fra x og x fra y.",
