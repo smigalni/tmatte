@@ -15,16 +15,9 @@ extra_javascript = [
 
 nav = [
   { "Hjem" = "index.md" },
-  { "Pilot – tentamen kap. 1–3" = [
-    { "Elevhefte" = "t/tentamen-kap1-3-elev.md" },
-    { "Lærerveiledning" = "t/tentamen-kap1-3-laerer.md" },
-  ] },
   { "T-matte" = [
     { "Kapittel 1 – Tall" = "t/kapittel-1-tall.md" },
-    { "Kapittel 2 – Algebra" = [
-      { "Teori og eksempler" = "t/kapittel-2-algebra.md" },
-      { "Blandede oppgaver" = "t/blandede-oppgaver-algebra.md" },
-    ] },
+    { "Kapittel 2 – Algebra" = "t/kapittel-2-algebra.md" },
     { "Kapittel 3 – Funksjoner" = "t/kapittel-3-funksjoner.md" },
     { "Udir- og eksamenskontroll" = "t/kontroll-kapittel-3-udir-eksamen.md" },
   ] },
