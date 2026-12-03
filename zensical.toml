@@ -24,6 +24,8 @@ nav = [
       { "Teori og eksempler" = "t/kapittel-2-algebra.md" },
       { "Blandede oppgaver" = "t/blandede-oppgaver-algebra.md" },
     ] },
+    { "Kapittel 3 – Funksjoner" = "t/kapittel-3-funksjoner.md" },
+    { "Udir- og eksamenskontroll" = "t/kontroll-kapittel-3-udir-eksamen.md" },
   ] },
 ]
 
