@@ -966,7 +966,7 @@ En god problemløser velger den representasjonen som gjør oppgaven enklest. Noe
 
 ??? note "Fasit – oppgave 3.2.3"
 
-    a) 0. b) 2. c) \(-\sqrt3,0,\sqrt3\). d) Omtrent \(x\approx-1,9\), \(-0,3\) og \(2,2\). e) Tre løsninger. f) Start på y-aksen, gå vannrett til grafen og loddrett ned til x-aksen.
+    a) 0. b) 2. c) \\(-\\sqrt3,0,\\sqrt3\\). d) \\(x=-1\\) og \\(x=2\\). e) Én reell løsning, omtrent \\(x\\approx-2,1\\). f) Start på y-aksen, gå vannrett til grafen og loddrett ned til x-aksen.
 
 ??? note "Fasit – oppgave 3.3.1"
 
