@@ -72,7 +72,7 @@ En verditabell viser noen valgte \(x\)-verdier og de tilhørende funksjonsverdie
 
     Punktene er \((-2,-3),(-1,-1),(0,1),(1,3),(2,5)\).
 
-    **Svar:** Tabellen viser at funksjonsverdien øker med 2 når \(x\) øker med 1.
+    __Svar:__ Tabellen viser at funksjonsverdien øker med 2 når \(x\) øker med 1.
 
 !!! question "Oppgave 3.1.1 – Finn funksjonsverdien"
 
@@ -389,7 +389,7 @@ Dette er en av de viktigste ferdighetene i funksjonslære. Du må kunne lese gra
 
     **Steg 3:** Les av høyden. Vi får \(y=5\).
 
-    **Svar:** \(f(2)=5\).
+    __Svar:__ \(f(2)=5\).
 
 !!! example "Eksempel 3.2.2 – Gitt y, finn x"
 
@@ -401,7 +401,7 @@ Dette er en av de viktigste ferdighetene i funksjonslære. Du må kunne lese gra
 
     **Steg 3:** Gå loddrett ned til \(x\)-aksen.
 
-    **Svar:** \(x=3\).
+    __Svar:__ \(x=3\).
 
 !!! important "Les av i riktig retning"
 
@@ -437,7 +437,7 @@ Dette er en av de viktigste ferdighetene i funksjonslære. Du må kunne lese gra
 
     Den vannrette linjen \(y=0\) er x-aksen. Den treffer parabelen i to punkter: \(x=-1\) og \(x=3\).
 
-    **Svar:** \(x=-1\) eller \(x=3\).
+    __Svar:__ \(x=-1\) eller \(x=3\).
 
 !!! question "Oppgave 3.2.2 – Les av parabelen begge veier"
 
@@ -520,7 +520,7 @@ Grafen er en rett linje.
     4=3\cdot1+b\quad\Rightarrow\quad b=1.
     \]
 
-    **Svar:**
+    __Svar:__
 
     \[
     f(x)=3x+1.
@@ -650,7 +650,7 @@ Topp- eller bunnpunktet er grafens høyeste eller laveste punkt. Fra ekstremalfo
     f(1)=(1+1)(1-3)=2\cdot(-2)=-4.
     \]
 
-    **Svar:** Bunnpunktet er \((1,-4)\).
+    __Svar:__ Bunnpunktet er \((1,-4)\).
 
 !!! example "Eksempel 3.4.2 – Finn funksjonen fra bunnpunkt og punkt"
 
@@ -672,7 +672,7 @@ Topp- eller bunnpunktet er grafens høyeste eller laveste punkt. Fra ekstremalfo
     8=4a\quad\Rightarrow\quad a=2.
     \]
 
-    **Svar:**
+    __Svar:__
 
     \[
     f(x)=2(x-2)^2-3.
@@ -781,7 +781,7 @@ Hvis vi kan skrive funksjonen som et produkt, er det lettere å finne nullpunkte
     x=0,\quad x=2,\quad x=-2.
     \]
 
-    **Svar:** Nullpunktene er \(-2,0,2\).
+    __Svar:__ Nullpunktene er \(-2,0,2\).
 
 <figure class="math-graph-frame">
   <div class="math-graph" data-math-graph="cubicThreeRoots" role="img" aria-label="Grafen til x i tredje minus fire x med nullpunktene minus to, null og to."></div>
@@ -863,7 +863,7 @@ finner vi skjæringspunktene ved å løse likningen. Vi kan også lese omtrentli
     g(2)=3,\qquad g(-1)=0.
     \]
 
-    **Svar:** Skjæringspunktene er \((2,3)\) og \((-1,0)\).
+    __Svar:__ Skjæringspunktene er \((2,3)\) og \((-1,0)\).
 
 !!! question "Oppgave 3.6.1 – Les av og regn ut"
 
@@ -959,7 +959,7 @@ En ball som kastes oppover, kan ofte beskrives omtrent med en andregradsfunksjon
     h(2)=-5\cdot2^2+20\cdot2=20.
     \]
 
-    **Svar:** Ballen er høyest 20 meter over bakken etter 2 sekunder.
+    __Svar:__ Ballen er høyest 20 meter over bakken etter 2 sekunder.
 
 !!! question "Oppgave 3.7.2 – Undersøk ballmodellen"
 
@@ -1042,7 +1042,7 @@ For andregradsfunksjoner henger dette sammen med andregradsulikheter. For tredje
 
     Nullpunktene er 1 og 3. Grafen vender oppover og ligger under x-aksen mellom nullpunktene.
 
-    **Svar:**
+    __Svar:__
 
     \[
     1<x<3.
@@ -1217,6 +1217,57 @@ En god problemløser velger den representasjonen som gjør oppgaven enklest. Noe
 ??? note "Fasit – oppgave 3.1.2"
 
     a) −3. b) \(x=-1\). c) Funksjonsverdien minker med 2. d) \(f(x)=-2x+1\).
+
+??? note "Fasit – oppgave 3.1.3"
+
+    a) y dobles.
+    b) y halveres.
+    c) y halveres.
+    d) y dobles.
+    e) y blir en firedel.
+
+??? note "Fasit – oppgave 3.1.4"
+
+    a) \(k=5\), \(y=5x\).
+    b) \(k=24\), \(y=24/x\).
+    c) \(y=35\).
+    d) \(y=2\).
+
+??? note "Fasit – oppgave 3.1.5"
+
+    a) Tabell A er proporsjonal.
+    b) Tabell B er omvendt proporsjonal.
+    c) A: \(y/x=4\). B: \(xy=16\).
+    d) A: \(y=4x\). B: \(y=16/x\).
+    e) A: 40. B: 1,6.
+
+??? note "Fasit – oppgave 3.1.6"
+
+    a) Figur 3.1.3.
+    b) Figur 3.1.4.
+    c) A: 6. B: 6.
+    d) A: \(x=2\). B: \(x=2\).
+    e) \(y=3x\) gir en rett linje. \(y=12/x\) gir en krum graf.
+
+??? note "Fasit – oppgave 3.1.7"
+
+    a) \(y=5x\). 3 dl gir 15 dl ferdig saft. 20 dl ferdig saft krever 4 dl konsentrat.
+    b) \(y=180/x\). Ved 60 km/t tar turen 3 timer. Ved 90 km/t tar turen 2 timer.
+
+??? note "Fasit – oppgave 3.1.8"
+
+    a) Omvendt proporsjonal betyr at produktet \(xy\) er konstant, ikke at forskjellen er konstant.
+    b) \(y(2)=12\) og \(y(4)=6\). Når x dobles, halveres y.
+    c) Eksempel: Når x dobles, blir y halvparten så stor.
+
+??? note "Fasit – oppgave 3.1.9"
+
+    a) Proporsjonal.
+    b) Ingen av delene.
+    c) Omvendt proporsjonal.
+    d) Ingen av delene.
+    e) Ingen av delene.
+    f) a er proporsjonal og c er omvendt proporsjonal.
 
 ??? note "Fasit – oppgave 3.2.1"
 
