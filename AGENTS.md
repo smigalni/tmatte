@@ -27,8 +27,10 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Oppgavetekst, deloppgaver og tilhørende svar skal ha tydelig vertikal struktur. Formel eller figur skal stå visuelt sammen med deloppgaven den hører til.
 - Alle koordinatsystemer skal ha tydelige pilspisser på aksene og etikettene x og y. Tallinjer skal vise retning med pilspisser og ha relevant variabelnavn.
 - Figurer skal ha korrekt skala, lesbare akseverdier, tydelige markeringer og matematisk riktig kurve/geometri. Ikke lever en skisse som mangler nødvendige akseetiketter eller retning.
-- Elev- og lærerversjon skal ha identisk oppgavenummerering, rekkefølge, ordlyd og figurer. Lærerversjonen skal i tillegg ha samsvarende fasit.
-- Trykk/PDF: første side skal kun inneholde MathPlatform-logoen. Selve opplegget starter på side 2.
+- Boka skal ha én integrert kapittelstruktur. Ikke lag separate elev- og lærerhefter.
+- Oppgaver og fasit skal stå i samme kapittelflyt: oppgaven i en tydelig oppgaveboks og fasiten i en tilhørende, skjult fasitboks rett etter oppgaven eller i en konsekvent fasitdel.
+- Kapittelstrukturen skal følge R1-boka: en oversiktlig kapittelinngang med læringsmål og tydelig inndeling i delkapitler/temaer. Hvert delkapittel skal ha teori, regler, gjennomarbeidede eksempler, oppgaver og fasit der det er naturlig.
+- Trykk/PDF skal være lesbar og ha samme faglige innhold som nettversjonen. Kontroller sideskift, figurer og fasitvisning i utskrift.
 - Disse kravene skal kontrolleres automatisk der det er mulig, og deretter visuelt i nettvisning og utskrift. En grønn CI-kontroll erstatter ikke visuell kontroll.
 
 ## Felles kvalitetskontroll på tvers av bøker
@@ -38,17 +40,14 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Den automatiske kontrollen er et ekstra sikkerhetslag. Den erstatter ikke faglig kontroll, Zensical-bygg eller visuell kontroll av siden.
 - Hvis en regel ikke passer T-matte, juster .book-quality.toml eksplisitt og begrunn unntaket; ikke ignorer regelen i den enkelte chat.
 
-## Ekstra regler for lærer-/elevhefter og oppgaveformatering
+## Ekstra regler for integrert kapittelbok
 
 - Sett alltid inn en tom linje rett etter overskriften på hver admonition-boks før innholdet begynner.
 - Sett inn en tom linje før hver deloppgave a), b), c) osv. Deloppgaver skal være egne avsnitt, aldri flere på samme linje.
-- MathJax skal bruke én vanlig omvendt skråstrek per avgrenser og kommando: `\(`, `\)`, `\frac`. Ikke lim inn dobbelt-escapede sekvenser som `\\(` eller `\\frac`.
-- Når en oppgave legges til, skal oppgavebanken kontrolleres for identiske eller nesten identiske oppgaver. En ny grafoppgave skal ikke bare gjenta en eksisterende oppgave med samme punkter og samme funksjon.
-- Ved endring av oppgaver skal elev- og lærerversjon oppdateres samlet. Lærerheftet skal inneholde nøyaktig samme oppgaver, ordlyd, rekkefølge og figurer som elevheftet, i tillegg til én fasitboks med samme oppgave-ID per oppgave.
-- Figurenes bildetekster skal bruke riktig oppgavenummer, for eksempel `Figur 2.1.2.`. Alle figurer skal ha alternativ tekst/ARIA-beskrivelse. Bildeteksten skal ikke røpe metoden eller svaret.
-- Fasit skal være skjult i lærerheftets nettvisning, men vises ved utskrift. Sluttsvar i fasitbokser med matematikk skal dobbeltunderstrekes.
-- Før levering skal oppgave-ID-er, fasit-ID-er, figurreferanser og grafnøkler sammenlignes mellom heftene. Kontroller også at ingen erstattet oppgavetype fortsatt ligger igjen under et annet oppgavenummer.
-
+- MathJax skal bruke én vanlig omvendt skråstrek per avgrenser og kommando. Ikke lim inn dobbelt-escapede sekvenser.
+- Når en oppgave legges til, skal oppgavebanken kontrolleres for identiske eller nesten identiske oppgaver.
+- Figurenes bildetekster skal bruke riktig kapittel-/delkapittelnummer. Alle figurer skal ha alternativ tekst/ARIA-beskrivelse. Bildeteksten skal ikke røpe metoden eller svaret.
+- Før levering skal oppgave-ID-er, fasit-ID-er, figurreferanser og grafnøkler kontrolleres mot kapittelets faktiske innhold.
 ## Obligatorisk kontroll før levering
 1. Sammenlign design med en eksisterende ferdig side.
 2. Kontroller matematikk, fasit, nummerering, lenker og bokser.
