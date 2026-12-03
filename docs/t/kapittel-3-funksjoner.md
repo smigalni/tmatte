@@ -1046,7 +1046,7 @@ En god problemløser velger den representasjonen som gjør oppgaven enklest. Noe
 
 ??? note "Fasit – oppgave 3.10.4"
 
-    a) \(O(10)=100\). b) \(x=10\) og \(x=25\). c) \(10<x<25\). d) Toppunkt ved \(x=20\), overskudd 300. e) Produksjonsmengden kan ikke være negativ.
+    a) \\(O(10)=100\\). b) \\(x=20-5\\sqrt6\\) og \\(x=20+5\\sqrt6\\), omtrent 7,75 og 32,25. c) \\(20-5\\sqrt6<x<20+5\\sqrt6\\). d) Toppunkt ved \\(x=20\\), overskudd 300. e) Produksjonsmengden kan ikke være negativ.
     
 ---
 
