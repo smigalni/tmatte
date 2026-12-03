@@ -966,7 +966,7 @@ En god problemløser velger den representasjonen som gjør oppgaven enklest. Noe
 
 ??? note "Fasit – oppgave 3.2.3"
 
-    a) 0. b) 2. c) \\(-\\sqrt3,0,\\sqrt3\\). d) \\(x=-1\\) og \\(x=2\\). e) Én reell løsning, omtrent \\(x\\approx-2,1\\). f) Start på y-aksen, gå vannrett til grafen og loddrett ned til x-aksen.
+    a) 0. b) 2. c) \(-\sqrt3,0,\sqrt3\). d) \(x=-1\) og \(x=2\). e) Én reell løsning, omtrent \(x\approx-2,1\). f) Start på y-aksen, gå vannrett til grafen og loddrett ned til x-aksen.
 
 ??? note "Fasit – oppgave 3.3.1"
 
@@ -1046,7 +1046,7 @@ En god problemløser velger den representasjonen som gjør oppgaven enklest. Noe
 
 ??? note "Fasit – oppgave 3.10.4"
 
-    a) \\(O(10)=100\\). b) \\(x=20-5\\sqrt6\\) og \\(x=20+5\\sqrt6\\), omtrent 7,75 og 32,25. c) \\(20-5\\sqrt6<x<20+5\\sqrt6\\). d) Toppunkt ved \\(x=20\\), overskudd 300. e) Produksjonsmengden kan ikke være negativ.
+    a) \(O(10)=100\). b) \(x=20-5\sqrt6\) og \(x=20+5\sqrt6\), omtrent 7,75 og 32,25. c) \(20-5\sqrt6<x<20+5\sqrt6\). d) Toppunkt ved \(x=20\), overskudd 300. e) Produksjonsmengden kan ikke være negativ.
     
 ---
 
