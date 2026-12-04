@@ -1220,7 +1220,7 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
 !!! question "Oppgave 3.11.3 – Parameter og nøyaktig én løsning"
 
-    Finn verdiene av \(b\) som gjør at likningen
+    a) Finn verdiene av \(b\) som gjør at likningen
 
     \[
     2x^2+bx+8=0
@@ -1703,7 +1703,7 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
 ??? note "Fasit – oppgave 3.11.3"
 
-    Nøyaktig én reell løsning krever \(D=0\). Dermed \(b^2-4\cdot2\cdot8=0\), så \(b^2=64\) og \(b=\pm8\).
+    a) Nøyaktig én reell løsning krever \(D=0\). Dermed \(b^2-4\cdot2\cdot8=0\), så \(b^2=64\) og \(b=\pm8\).
 
     b) \(D=b^2-4(-2)\cdot5=b^2+40\). Dette er positivt for alle reelle \(b\), så likningen har alltid to reelle løsninger. Det finnes ingen reell verdi av \(b\) som gir nøyaktig én løsning.
 
