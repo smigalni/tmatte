@@ -1655,7 +1655,9 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
 ??? note "Fasit – oppgave 3.10.3"
 
-    a) \(x^3-4x+a x^2-4a=(x^2-4)(x+a)\).
+    a)
+
+    \(x^3-4x+a x^2-4a=(x^2-4)(x+a)\).
 
     b) \(x=-a\) er nullpunkt.
 
