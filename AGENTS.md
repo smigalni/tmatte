@@ -55,16 +55,19 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 4. Kontroller branch og endrede filer.
 5. Si tydelig fra hvis bygg eller visuell kontroll ikke ble utført.
 
-## Felles navigasjonsstandard – samme prinsipp som R-matte
+## Obligatorisk kapittel- og navigasjonsstruktur – samme prinsipp som R-matte
 
-- Navigasjonen i T-matte skal følge samme hierarki og brukerlogikk som R-matte: **Hjem → fag → kapittel → delkapittel/tema**.
-- Kapitler og delkapitler skal vises i en tydelig, logisk rekkefølge. Bruk samme nummererings- og navngivningsprinsipp på tvers av bøkene.
-- Et navigasjonspunkt i Zensical skal alltid peke til en faktisk Markdown-fil. Ikke bruk `#anker` som mål i venstremenyen.
-- Når et kapittel er samlet i én Markdown-fil, skal delkapitlene foreløpig navigeres via sidens innholdsfortegnelse og interne lenker. Ikke lag falske undermenypunkter som alle peker til samme side.
-- Hvis vi vil ha egne delkapittelpunkt i venstremenyen, skal kapittelet først deles i separate Markdown-filer per delkapittel. Flytt innhold målrettet og bevar oppgaver, eksempler, fasiter, figurer og eksisterende ID-er.
-- Ikke splitt eller flytt kapittelinnhold bare for å endre navigasjonen uten at dette er en eksplisitt del av oppgaven. Før og etter en slik endring skal Git-diff kontrolleres for å sikre at faginnholdet er bevart.
+- Navigasjonen i T-matte skal følge samme hierarki og brukerlogikk som R-matte: **Hjem → fag → kapitteloversikt → delkapittel/tema**.
+- Hvert kapittel skal ha sin egen mappe under `docs/t/`, for eksempel `docs/t/kapittel-1/`.
+- Hver kapittelmappe skal inneholde en `index.md` med kapitteltittel, læringsmål, kort introduksjon og lenker til delkapitlene.
+- Hvert delkapittel skal være en egen Markdown-fil med kapittelnummer i overskriften, for eksempel `delkapittel-1-1.md` med overskriften `1.1`.
+- Fasit, kapitteloppsummering, prøveforberedelse og andre egne ressurser skal ligge som separate sider når de er egne navigasjonspunkter.
+- Zensical-navigasjonen skal vise kapitteloversikten og alle delkapitlene som faktiske undersider i riktig rekkefølge. Ikke bruk ankerlenker eller flere menypunkter som peker til samme fil.
+- Ikke gå tilbake til én stor Markdown-fil per kapittel. Ikke opprett en monolittisk kapittelside som inneholder alle delkapitlene.
+- Ved flytting eller oppdeling skal eksisterende teori, eksempler, oppgaver, fasiter, figurer, oppgavenumre og ID-er bevares. Flytt innhold målrettet; ikke regenerer eller skriv om faginnhold som del av strukturarbeidet.
+- Oppdater kapitteloversikter, forsiden, interne lenker og Zensical-navigasjonen samtidig. Kontroller at alle nav-stier peker til eksisterende filer.
 - Ved review skal navigasjonen sammenlignes direkte med R-matte: hierarki, rekkefølge, synlige navn, aktiv side og enkel vei tilbake til kapitteloversikten.
-- Unntak fra denne standarden må begrunnes og dokumenteres; T-matte skal ikke få en tilfeldig, separat navigasjonsstil.
+- Avvik fra denne standarden må begrunnes og dokumenteres. T-matte skal ikke ha en tilfeldig eller separat navigasjonsstil.
 
 ## Pedagogiske regler – introdusering av symboler, begreper og notasjon
 
