@@ -349,7 +349,7 @@
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
-??? note "Fasit – oppgave 3.10.1"
+??? note "Fasit – oppgave 3.13.1"
 
     a) Første, andre og tredje grad.
 
@@ -363,7 +363,7 @@
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
-??? note "Fasit – oppgave 3.10.2"
+??? note "Fasit – oppgave 3.13.2"
 
     a) \(f(x)=a(x+1)(x-3)\).
 
@@ -375,7 +375,7 @@
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
-??? note "Fasit – oppgave 3.10.3"
+??? note "Fasit – oppgave 3.13.3"
 
     a)
 
@@ -390,7 +390,7 @@
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 
-??? note "Fasit – oppgave 3.10.4"
+??? note "Fasit – oppgave 3.13.4"
 
     a) \(O(10)=100\).
 
