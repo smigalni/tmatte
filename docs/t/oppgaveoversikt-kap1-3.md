@@ -117,8 +117,8 @@ Disse temaene overlapper i stor grad med de to algebrafilene og pilotsettet. De 
 | Andregradsfunksjoner | Verditabell, nullpunkter, bunnpunkt, tre former, graf til uttrykk | God bredde; elevens håndtegning av graf må fortsatt øves |
 | Tredjegradsfunksjoner | Grafgjenkjenning, faktorisering, nullpunkter, graf til uttrykk | Grunnlag finnes; lokale ekstremalpunkter og vendepunkt er ikke eksplisitt undersøkt |
 | Faktorisering | Egen oppgavegruppe og funksjonsoppgaver | God dekning, men må kobles tydelig til nullpunkter |
-| Skjæringspunkter mellom to funksjoner | Ikke en egen oppgave i pilotsettet | **Hull:** lag minst én oppgave der eleven finner skjæringspunkter både grafisk og algebraisk |
-| Programmering | For-løkke, funksjon, `range`, trekanttall | **Hull for den planlagte økten:** ingen oppgave med numerisk nullpunktssøk ved hjelp av `while` |
+| Skjæringspunkter mellom to funksjoner | Oppgave 3.6.1: les av, løs algebraisk og finn koordinatene | Dekket i kapittel 3 |
+| Programmering | Kapittel 1 har Python-kode og løkker; oppgave 1.7.4 trener lesing av kode som finner nullpunkter | Lesing av kode er dekket; numerisk nullpunktssøk med `while` mangler fortsatt |
 | Likninger og ulikheter | Egen algebrafil og blandet oppgavebank; lærebokfasit kap. 3 | Andregradsulikheter og sammenhengen med grafen må kontrolleres/utvides |
 | Polynomdivisjon | Ikke synlig i pilotsettet | Ikke prioritert i denne økten, men inngår i 1T-læreplanen |
 | Modellering | Lineær taxi-modell og andregradsmodell | Enkel innføring; gyldighetsområde og begrensninger kan styrkes |
@@ -152,7 +152,26 @@ Piloten støtter særlig disse kompetansemålene:
 3. Sett av 15 minutter til en egen, enkel `while`-oppgave om numerisk nullpunktssøk. Bygg på elevens kjente kodeeksempel og endre én ting om gangen.
 4. Legg til en oppgave om skjæringspunkt mellom to funksjoner.
 5. Rett 1:1-skalaen i grafmotoren separat, og kontroller grafene visuelt.
-6. Kjør bokas kvalitetskontroll og bygg. Den siste registrerte GitHub Actions-kjøringen på branchen hadde vellykket bygg og JavaScript-syntakskontroll, men feilet i jobben for Markdown-kvalitet. Dette må undersøkes og rettes før vi kaller branchen grønn.
+6. Kjør bokas kvalitetskontroll og bygg. Etter formateringsretting er både Markdown-kvalitetskontroll og bygg/JavaScript-kontroll grønne på branchen.
+
+
+## 9. Oppdatert dekning etter undervisning 3. desember 2026
+
+Følgende observerte behov er nå lagt inn i de integrerte kapittelsidene:
+
+| Behov fra undervisningen | Plassering | Status |
+|---|---|---|
+| Definisjonsmengde og verdimengde | 3.11.1 | Dekket med parabel og grafisk begrunnelse |
+| Finne andregradsuttrykk fra bunnpunkt og punkt | 3.11.2 | Dekket fra ekstremalform til standardform |
+| Parameterverdi for nøyaktig én løsning | 3.11.3 | Dekket med diskriminant; også den konkrete likningen fra timen er analysert og har ingen reell parameterverdi som gir én løsning |
+| Bevis for y-koordinaten til ekstremalpunktet | 3.11.4 | Dekket med algebraisk utledning |
+| Bestemme to parametere i tredjegradsfunksjon fra to punkter | 3.11.5 | Dekket med likningssystem |
+| Lese Python-kode som finner nullpunkter | 1.7.4 | Dekket i kapittel 1 |
+| Forenkle røtter og håndtere algebraiske uttrykk i nevner | Kapittel 1, del 4; kapittel 2, del 5 | Eksisterende trening beholdt; bør testes særskilt mot elevens usikkerhet |
+
+Kapittel 2 sine oppgave- og eksempel-ID-er er harmonisert til formatet kapittel.delkapittel.løpenummer. Fasit-ID-ene følger nå samme nummerering. Kapittel 1 og 3 har tilsvarende hierarkisk nummerering. Fasitblokker med matematikk har fått standardisert sluttsvarmarkering.
+
+Dette er en dekningstilpasning, ikke en fullstendig faglig eller visuell godkjenning av hele boka. Gjenstående arbeid før full review: full matematisk kontroll av alle oppgaver og fasiter, eksplisitt MAT09-01-matrise for kapittel 1–3, kontroll av 1:1-skala i grafmotoren og visuell kontroll av utskrift/mobil/desktop.
 
 ## 8. Kontrollgrenser
 
