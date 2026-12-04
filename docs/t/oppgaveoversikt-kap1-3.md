@@ -8,7 +8,7 @@
 
 | Kilde | Omfang | Status |
 |---|---:|---|
-| `kapittel-2-algebra.md` | 9 oppgavegrupper | Alle 9 har fasitblokk |
+| `kapittel-2/` | 9 oppgavegrupper | Alle 9 har fasitblokk |
 | `blandede-oppgaver-algebra.md` | 48 oppgaver | Fasit fordelt på fire nivåblokker |
 | Tidligere oppgaver laget i chat (26.11) | Historisk sett omtalt som 22 oppgaver | Temaer er gjenfunnet, men fullstendige originaltekster/ID-er er ikke rekonstruert her. Ikke tell disse som 22 nye oppgaver før de er sammenlignet mot filene over. |
 | Tidligere pilotversjon (26.11) | Omtalt som 21 oppgaver | Historisk telling. Den aktive branchen har nå 31 oppgaver; 21 skal ikke telles i tillegg. |
@@ -69,7 +69,7 @@ Vanskelighetsgrad er foreløpig vurdert pedagogisk: **G** = grunnleggende, **M**
 
 ### Kapittel 2 – Algebra
 
-`kapittel-2-algebra.md` har ni oppgavegrupper:
+`kapittel-2/` har ni oppgavegrupper:
 
 1. Samle ledd
 2. Parentesregning

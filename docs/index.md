@@ -13,7 +13,7 @@
     <span class="course-tag">KAPITTEL 1</span>
     <h3>Tall</h3>
     <p>Tallmengder, intervaller, potenser, røtter, primtall, figurtall og enkel programmering.</p>
-    <p><strong><a href="t/kapittel-1-tall.md">Gå til kapittel 1 →</a></strong></p>
+    <p><strong><a href="t/kapittel-1/index.md">Gå til kapittel 1 →</a></strong></p>
   </div>
   <div class="chapter-formula">\\(\\mathbb N\\subset\\mathbb Z\\)</div>
 </div>
@@ -23,7 +23,7 @@
     <span class="course-tag">KAPITTEL 2</span>
     <h3>Algebra</h3>
     <p>Samle ledd, regne med parenteser, bruke kvadratsetningene, faktorisere og forenkle algebraiske brøkuttrykk.</p>
-    <p><strong><a href="t/kapittel-2-algebra.md">Gå til kapittel 2 →</a></strong></p>
+    <p><strong><a href="t/kapittel-2/index.md">Gå til kapittel 2 →</a></strong></p>
   </div>
   <div class="chapter-formula">\( (a+b)^2 \)</div>
 </div>
@@ -33,7 +33,7 @@
     <span class="course-tag">KAPITTEL 3</span>
     <h3>Funksjoner</h3>
     <p>Første-, andre- og tredjegradsfunksjoner, grafer, nullpunkter, skjæringspunkter og praktiske modeller.</p>
-    <p><strong><a href="t/kapittel-3-funksjoner.md">Gå til kapittel 3 →</a></strong></p>
+    <p><strong><a href="t/kapittel-3/index.md">Gå til kapittel 3 →</a></strong></p>
   </div>
   <div class="chapter-formula">\\(y=f(x)\\)</div>
 </div>

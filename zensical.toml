@@ -16,11 +16,48 @@ extra_javascript = [
 nav = [
   { "Hjem" = "index.md" },
   { "T-matte" = [
-    { "Kapittel 1 – Tall" = "t/kapittel-1-tall.md" },
-    { "Kapittel 2 – Algebra" = "t/kapittel-2-algebra.md" },
-    { "Kapittel 3 – Funksjoner" = "t/kapittel-3-funksjoner.md" },
-    { "Udir- og eksamenskontroll" = "t/kontroll-kapittel-3-udir-eksamen.md" },
-  ] },
+    { "Kapittel 1 – Tall" = [
+      { "Kapitteloversikt" = "t/kapittel-1/index.md" },
+      { "1.1 Tallmengder" = "t/kapittel-1/delkapittel-1-1.md" },
+      { "1.2 Intervaller, ulikheter og listeform" = "t/kapittel-1/delkapittel-1-2.md" },
+      { "1.3 Regning med fortegn og potenser" = "t/kapittel-1/delkapittel-1-3.md" },
+      { "1.4 Kvadratrøtter" = "t/kapittel-1/delkapittel-1-4.md" },
+      { "1.5 Primtall og primtallsfaktorisering" = "t/kapittel-1/delkapittel-1-5.md" },
+      { "1.6 Tallfølger og figurtall" = "t/kapittel-1/delkapittel-1-6.md" },
+      { "1.7 Programmering med løkker" = "t/kapittel-1/delkapittel-1-7.md" },
+      { "Fasit" = "t/kapittel-1/fasit.md" },
+      { "Før du går videre" = "t/kapittel-1/oppsummering.md" }
+    ] },
+    { "Kapittel 2 – Algebra" = [
+      { "Kapitteloversikt" = "t/kapittel-2/index.md" },
+      { "2.1 Algebraiske uttrykk" = "t/kapittel-2/delkapittel-2-1.md" },
+      { "2.2 Parenteser og distribusjonsregelen" = "t/kapittel-2/delkapittel-2-2.md" },
+      { "2.3 Kvadratsetningene" = "t/kapittel-2/delkapittel-2-3.md" },
+      { "2.4 Faktorisering" = "t/kapittel-2/delkapittel-2-4.md" },
+      { "2.5 Algebraiske brøkuttrykk" = "t/kapittel-2/delkapittel-2-5.md" },
+      { "2.6 Likninger og faktorisering" = "t/kapittel-2/delkapittel-2-6.md" },
+      { "2.7 Blandede oppgaver" = "t/kapittel-2/delkapittel-2-7.md" },
+      { "Fasit" = "t/kapittel-2/fasit.md" },
+      { "Før prøven" = "t/kapittel-2/oppsummering.md" }
+    ] },
+    { "Kapittel 3 – Funksjoner" = [
+      { "Kapitteloversikt" = "t/kapittel-3/index.md" },
+      { "3.1 Hva er en funksjon?" = "t/kapittel-3/delkapittel-3-1.md" },
+      { "3.2 Slik leser du en graf" = "t/kapittel-3/delkapittel-3-2.md" },
+      { "3.3 Førstegradsfunksjoner" = "t/kapittel-3/delkapittel-3-3.md" },
+      { "3.4 Andregradsfunksjoner" = "t/kapittel-3/delkapittel-3-4.md" },
+      { "3.5 Tredjegradsfunksjoner" = "t/kapittel-3/delkapittel-3-5.md" },
+      { "3.6 Skjæringspunkter mellom grafer" = "t/kapittel-3/delkapittel-3-6.md" },
+      { "3.7 Funksjoner i praktiske situasjoner" = "t/kapittel-3/delkapittel-3-7.md" },
+      { "3.8 Nullpunkter, fortegn og ulikheter" = "t/kapittel-3/delkapittel-3-8.md" },
+      { "3.9 Velg representasjon og metode" = "t/kapittel-3/delkapittel-3-9.md" },
+      { "3.10 Blandet trening" = "t/kapittel-3/delkapittel-3-10.md" },
+      { "3.11 Målrettet trening: definisjonsmengde, parameter og funksjonsuttrykk" = "t/kapittel-3/delkapittel-3-11.md" },
+      { "3.12 Oppsummering" = "t/kapittel-3/delkapittel-3-12.md" },
+      { "Fasit" = "t/kapittel-3/fasit.md" }
+    ] },
+    { "Udir- og eksamenskontroll" = "t/kontroll-kapittel-3-udir-eksamen.md" }
+  ] }
 ]
 
 [project.theme]
