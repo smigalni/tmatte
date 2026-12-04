@@ -2,6 +2,8 @@
 
 # Blandede oppgaver – funksjoner
 
+## Oppgaver
+
 !!! question "Oppgave 3.10.1 – Fra uttrykk til graf"
 
     Gitt funksjonene
