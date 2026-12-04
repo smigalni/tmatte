@@ -693,6 +693,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     f) \(\mathbb Z\)
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.1.2"
 
     a) Sant.
@@ -707,6 +709,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     f) Sant. For eksempel tilhører 4 alle de fire mengdene.
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.2.1"
 
     a) \(-3\le x<2\), \([-3,2\rangle\), heltall: \(\{-3,-2,-1,0,1\}\).
@@ -716,6 +720,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
     c) \(x<4\), \(\langle-\infty,4\rangle\). Heltallene fortsetter uendelig mot venstre.
 
     d) \(x\ge-2\), \([-2,\infty\rangle\). Heltallene fortsetter uendelig mot høyre.
+
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 1.2.2"
 
@@ -727,6 +733,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     d) \(x\ge4\).
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.2.3"
 
     a) Eleven har byttet om hvilket endepunkt som er med.
@@ -734,6 +742,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
     b) \(2<x\le6\).
 
     c) \(\{3,4,5,6\}\).
+
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 1.3.1"
 
@@ -747,6 +757,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     e) \(-15\)
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.3.2"
 
     a) \(3^6\)
@@ -759,6 +771,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     e) \(a^4\)
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.4.1"
 
     a) \(2\sqrt5\)
@@ -768,6 +782,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
     c) \(4\sqrt5\)
 
     d) \(7\sqrt2\)
+
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 1.4.2"
 
@@ -779,6 +795,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     d) \(5\)
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.5.1"
 
     a) \(2^2\cdot3^2\)
@@ -789,6 +807,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     d) \(2^3\cdot3\cdot5\)
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.5.2"
 
     a) 2, 13 og 29.
@@ -796,6 +816,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
     b) 1 har bare én positiv divisor og oppfyller ikke definisjonen på primtall.
 
     c) \(2^2\cdot3\cdot5=60\).
+
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 1.6.1"
 
@@ -807,6 +829,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     d) \(4n+2=42\), altså \(n=10\).
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.6.2"
 
     a) 1, 3, 6, 10, 15.
@@ -816,6 +840,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
     c) \(K_{15}=15^2=225\).
 
     d) Summen av tallene fra 1 til \(n\) kan pares fra hver sin ende. Hvert par gir \(n+1\), og det er \(n/2\) par. Dermed blir summen \(\frac{n(n+1)}2\). (For oddetall kan midterste ledd stå alene.)
+
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 1.6.3"
 
@@ -851,9 +877,13 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     c) Hvilken del av koden beregner diskriminanten?
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 ??? note "Fasit – oppgave 1.7.4"
 
     a) \(2.0\ 3.0\) (Python skriver tallene som flyttall). b) Nullpunktene er \(x=2\) og \(x=3\). c) Linjen `D = b**2 - 4*a*c`.
+
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 1.7.1"
 
