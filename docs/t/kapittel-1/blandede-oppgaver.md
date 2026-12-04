@@ -2,6 +2,8 @@
 
 Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primtallsfaktorisering og tallmønstre. Velg selv framgangsmåte, og forklar valgene dine.
 
+## Oppgaver
+
 !!! question "Oppgave 1.8.1 – Tallmengder og intervaller"
 
     La \(A=\{-3,0,\frac12,\sqrt9,\sqrt5,4\}\).
