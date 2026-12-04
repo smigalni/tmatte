@@ -1,6 +1,6 @@
 <a id="delkapittel-3-10"></a>
 
-## Blandede oppgaver – funksjoner
+# Blandede oppgaver – funksjoner
 
 !!! question "Oppgave 3.10.1 – Fra uttrykk til graf"
 
