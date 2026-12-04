@@ -2,6 +2,8 @@
 
 Vis mellomregning. Oppgi betingelser for algebraiske brøker, og kontroller løsningene i originaluttrykket når det er relevant.
 
+## Oppgaver
+
 !!! question "Oppgave 2.8.1 – Forenkling"
     Forenkle \((3(2x-1)-2(x+4)+5)\).
 
