@@ -29,7 +29,14 @@ I dette kapittelet arbeider vi særlig med polynomfunksjoner av første, andre o
 - [3.7 Funksjoner i praktiske situasjoner](delkapittel-3-7.md)
 - [3.8 Nullpunkter, fortegn og ulikheter](delkapittel-3-8.md)
 - [3.9 Velg representasjon og metode](delkapittel-3-9.md)
-- [3.10 Blandet trening](delkapittel-3-10.md)
+
 - [3.11 Målrettet trening: definisjonsmengde, parameter og funksjonsuttrykk](delkapittel-3-11.md)
 - [3.12 Oppsummering](delkapittel-3-12.md)
+
+## Kapittelavslutning
+
 - [Fasit](fasit.md)
+- [Blandede oppgaver](blandede-oppgaver.md)
+- [Kapittelprøve](kapittelprove.md)
+- [Forberedelse til muntlig](muntlig-forberedelse.md)
+- [Formeloversikt](formeloversikt.md)
