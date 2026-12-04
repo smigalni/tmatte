@@ -15,28 +15,28 @@ Du skal kunne forklare hvorfor algebraiske omskrivinger er gyldige, og vise hvor
 ## Muntlige oppgaver
 
 !!! question "Muntlig oppgave 1 – Fra parentes til uttrykk"
-    Forklar og vis med et eksempel hvorfor (a(b+c)=ab+ac). Hva går ofte galt når det står et minustegn foran en parentes?
+    Forklar og vis med et eksempel hvorfor \((a(b+c)=ab+ac)\). Hva går ofte galt når det står et minustegn foran en parentes?
 
 ??? note "Momenter i et godt svar"
     Vis at faktoren utenfor parentesen multipliseres med hvert ledd. Ved minus foran parentesen skifter alle ledd fortegn.
 
 !!! question "Muntlig oppgave 2 – Kvadratsetningene"
-    Utled ((a+b)^2=a^2+2ab+b^2) ved å gange parentesene sammen. Forklar hvordan du kjenner igjen uttrykket baklengs.
+    Utled \(((a+b)^2=a^2+2ab+b^2)\) ved å gange parentesene sammen. Forklar hvordan du kjenner igjen uttrykket baklengs.
 
 ??? note "Momenter i et godt svar"
-    ((a+b)(a+b)=a^2+ab+ab+b^2). Midtleddene blir (2ab). Baklengs ser du etter to kvadrater og et dobbeltprodukt.
+    \(((a+b)(a+b)=a^2+ab+ab+b^2)\). Midtleddene blir \((2ab)\). Baklengs ser du etter to kvadrater og et dobbeltprodukt.
 
 !!! question "Muntlig oppgave 3 – Faktorisering og nullprodukt"
-    Forklar hvordan du løser (x^2-5x+6=0) ved faktorisering. Hvorfor kan du sette hver faktor lik null?
+    Forklar hvordan du løser \((x^2-5x+6=0)\) ved faktorisering. Hvorfor kan du sette hver faktor lik null?
 
 ??? note "Momenter i et godt svar"
-    (x^2-5x+6=(x-2)(x-3)). Et produkt er null hvis minst én faktor er null, derfor (x=2) eller (x=3).
+    \((x^2-5x+6=(x-2)(x-3))\). Et produkt er null hvis minst én faktor er null, derfor \((x=2)\) eller \((x=3)\).
 
 !!! question "Muntlig oppgave 4 – Brøkuttrykk og betingelser"
-    Forklar hvorfor (\frac{x^2-9}{x-3}=x+3) bare gjelder når (x\ne3). Hva skjer med definisjonsmengden når vi forkorter?
+    Forklar hvorfor \((\frac{x^2-9}{x-3}=x+3)\) bare gjelder når \((x\ne3)\). Hva skjer med definisjonsmengden når vi forkorter?
 
 ??? note "Momenter i et godt svar"
-    Den opprinnelige nevneren kan ikke være null. Forkorting endrer ikke at (x=3) var utelukket i originaluttrykket.
+    Den opprinnelige nevneren kan ikke være null. Forkorting endrer ikke at \((x=3)\) var utelukket i originaluttrykket.
 
 ## Kjennetegn på en god muntlig framføring
 
