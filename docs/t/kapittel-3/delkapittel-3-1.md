@@ -89,15 +89,15 @@ En verditabell viser noen valgte \(x\)-verdier og de tilhørende funksjonsverdie
 
     a) \(f(0)=3\cdot0-2=-2\).
 
-        b) \(f(2)=3\cdot2-2=4\).
+    b) \(f(2)=3\cdot2-2=4\).
 
-        c) \(f(-3)=3\cdot(-3)-2=-11\).
+    c) \(f(-3)=3\cdot(-3)-2=-11\).
 
-        d) \(f(5)=3\cdot5-2=13\).
+    d) \(f(5)=3\cdot5-2=13\).
 
-        e) \(3x-2=4\Rightarrow x=2\).
+    e) \(3x-2=4\Rightarrow x=2\).
 
-        **Svar:** a) −2, b) 4, c) −11, d) 13, e) \(x=2\).
+    **Svar:** a) −2, b) 4, c) −11, d) 13, e) \(x=2\).
 
 !!! question "Oppgave 3.1.2 – Les av en verditabell"
 
@@ -274,13 +274,13 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     a) \(f(2)=-3\).
 
-        b) \(x=-1\).
+    b) \(x=-1\).
 
-        c) Funksjonsverdien minker med 2.
+    c) Funksjonsverdien minker med 2.
 
-        d) \(f(x)=-2x+1\).
+    d) \(f(x)=-2x+1\).
 
-        **Svar:** −3, −1, −2 og \(f(x)=-2x+1\).
+    **Svar:** −3, −1, −2 og \(f(x)=-2x+1\).
 
 !!! question "Oppgave 3.1.3 – Hva skjer med y?"
 
@@ -322,11 +322,11 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     a) \(k=20/4=5\), altså \(y=5x\).
 
-        b) \(k=3\cdot8=24\), altså \(y=24/x\).
+    b) \(k=3\cdot8=24\), altså \(y=24/x\).
 
-        c) \(y=5\cdot7=35\).
+    c) \(y=5\cdot7=35\).
 
-        d) \(y=24/12=2\).
+    d) \(y=24/12=2\).
 
 !!! question "Oppgave 3.1.5 – Finn sammenhengen fra tabellen"
 
@@ -358,13 +358,13 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     a) Tabell A viser proporsjonalitet.
 
-        b) Tabell B viser omvendt proporsjonalitet.
+    b) Tabell B viser omvendt proporsjonalitet.
 
-        c) A: \(y/x=4\). B: \(xy=16\).
+    c) A: \(y/x=4\). B: \(xy=16\).
 
-        d) A: \(y=4x\). B: \(y=16/x\).
+    d) A: \(y=4x\). B: \(y=16/x\).
 
-        e) Når \(x=10\): A gir \(y=40\), B gir \(y=1,6\).
+    e) Når \(x=10\): A gir \(y=40\), B gir \(y=1,6\).
 
 !!! question "Oppgave 3.1.6 – Hvilken graf passer?"
 
@@ -386,13 +386,13 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     a) Figur 3.1.3.
 
-        b) Figur 3.1.4.
+    b) Figur 3.1.4.
 
-        c) Ved \(x=2\): \(y=6\) på begge grafene.
+    c) Ved \(x=2\): \(y=6\) på begge grafene.
 
-        d) Ved \(y=6\): \(x=2\) på begge grafene.
+    d) Ved \(y=6\): \(x=2\) på begge grafene.
 
-        e) Proporsjonalitet har formen \(y=kx\), som gir en rett linje. Omvendt proporsjonalitet har formen \(y=k/x\), som gir en krum graf.
+    e) Proporsjonalitet har formen \(y=kx\), som gir en rett linje. Omvendt proporsjonalitet har formen \(y=k/x\), som gir en krum graf.
 
 !!! question "Oppgave 3.1.7 – Tekstoppgaver"
 
@@ -419,7 +419,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     **a) Saftblanding:** \(y=5x\). 3 dl konsentrat gir 15 dl ferdig saft. For 20 dl ferdig saft trengs 4 dl konsentrat.
 
-        **b) Kjøretur:** \(y=180/x\) timer. Ved 60 km/t tar turen 3 timer; ved 90 km/t tar den 2 timer. Når farten øker for en fast strekning, minker tiden tilsvarende.
+    **b) Kjøretur:** \(y=180/x\) timer. Ved 60 km/t tar turen 3 timer; ved 90 km/t tar den 2 timer. Når farten øker for en fast strekning, minker tiden tilsvarende.
 
 !!! question "Oppgave 3.1.8 – Finn feilen"
 
@@ -439,9 +439,9 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     a) Omvendt proporsjonalitet betyr at produktet \(xy\) er konstant, ikke at forskjellen mellom tallene er konstant.
 
-        b) Når \(x=2\), er \(y=24/2=12\). Når \(x=4\), er \(y=24/4=6\). x dobles, og y halveres.
+    b) Når \(x=2\), er \(y=24/2=12\). Når \(x=4\), er \(y=24/4=6\). x dobles, og y halveres.
 
-        c) En riktig forklaring: «Når x dobles, halveres y, fordi produktet xy er konstant.»
+    c) En riktig forklaring: «Når x dobles, halveres y, fordi produktet xy er konstant.»
 
 !!! question "Oppgave 3.1.9 – Er det proporsjonalitet?"
 
@@ -464,13 +464,13 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     a) Proporsjonal: \(y=5x\).
 
-        b) Verken proporsjonal eller omvendt proporsjonal.
+    b) Verken proporsjonal eller omvendt proporsjonal.
 
-        c) Omvendt proporsjonal: \(y=30/x\).
+    c) Omvendt proporsjonal: \(y=30/x\).
 
-        d) Verken proporsjonal eller omvendt proporsjonal.
+    d) Verken proporsjonal eller omvendt proporsjonal.
 
-        e) Verken proporsjonal eller omvendt proporsjonal.
+    e) Verken proporsjonal eller omvendt proporsjonal.
 
-        f) a) viser proporsjonalitet; c) viser omvendt proporsjonalitet.
+    f) a) viser proporsjonalitet; c) viser omvendt proporsjonalitet.
 
