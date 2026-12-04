@@ -27,7 +27,7 @@ Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primt
 
     c) \((\{\frac12,\sqrt5\})\).
 
-    d) \(( \\langle-2,4] )\).
+    d) \(( \langle-2,4] )\).
 
     **Svar:**
 
