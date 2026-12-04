@@ -54,3 +54,14 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 3. Kjør relevante tester og Zensical-bygg hvis miljøet er tilgjengelig.
 4. Kontroller branch og endrede filer.
 5. Si tydelig fra hvis bygg eller visuell kontroll ikke ble utført.
+
+## Felles navigasjonsstandard – samme prinsipp som R-matte
+
+- Navigasjonen i T-matte skal følge samme hierarki og brukerlogikk som R-matte: **Hjem → fag → kapittel → delkapittel/tema**.
+- Kapitler og delkapitler skal vises i en tydelig, logisk rekkefølge. Bruk samme nummererings- og navngivningsprinsipp på tvers av bøkene.
+- Et navigasjonspunkt i Zensical skal alltid peke til en faktisk Markdown-fil. Ikke bruk `#anker` som mål i venstremenyen.
+- Når et kapittel er samlet i én Markdown-fil, skal delkapitlene foreløpig navigeres via sidens innholdsfortegnelse og interne lenker. Ikke lag falske undermenypunkter som alle peker til samme side.
+- Hvis vi vil ha egne delkapittelpunkt i venstremenyen, skal kapittelet først deles i separate Markdown-filer per delkapittel. Flytt innhold målrettet og bevar oppgaver, eksempler, fasiter, figurer og eksisterende ID-er.
+- Ikke splitt eller flytt kapittelinnhold bare for å endre navigasjonen uten at dette er en eksplisitt del av oppgaven. Før og etter en slik endring skal Git-diff kontrolleres for å sikre at faginnholdet er bevart.
+- Ved review skal navigasjonen sammenlignes direkte med R-matte: hierarki, rekkefølge, synlige navn, aktiv side og enkel vei tilbake til kapitteloversikten.
+- Unntak fra denne standarden må begrunnes og dokumenteres; T-matte skal ikke få en tilfeldig, separat navigasjonsstil.
