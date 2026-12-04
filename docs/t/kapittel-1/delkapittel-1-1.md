@@ -45,7 +45,7 @@ Tall kan deles inn i ulike mengder. Hvilken tallmengde et tall tilhører, fortel
       <figcaption>Figur 1.1 – Tallmengdene. Hver sirkel ligger inni mengden den er en del av.</figcaption>
     </figure>
 
-    Null er ikke med i \(\mathbb N\), men er med i \(\mathbb N_0\) og \(\mathbb Z\). Derfor gjelder \(\mathbb N_0\subset\mathbb Z\) også.
+    Null er ikke med i \(\mathbb N\), men er med i \(\mathbb Z\).
 Et tall kan tilhøre flere mengder samtidig. For eksempel er \(5\) både et naturlig tall, et heltall, et rasjonalt tall og et reelt tall.
 
 Tallet \(-3\) er et heltall, men ikke et naturlig tall. Det kan også skrives som \(-\frac31\), og er derfor rasjonalt.
@@ -82,7 +82,7 @@ Tallet \(\sqrt2\) er reelt, men ikke rasjonalt. Det kan ikke skrives nøyaktig s
 
 !!! question "Oppgave 1.1.1 – Plasser tallene"
 
-    Velg den minste tallmengden som inneholder tallet. Bruk \(\mathbb N,\mathbb N_0,\mathbb Z,\mathbb Q\) eller \(\mathbb R\).
+    Velg den minste tallmengden som inneholder tallet. Bruk \(\mathbb N,\mathbb Z,\mathbb Q\) eller \(\mathbb R\).
 
     a) \(12\)
 
