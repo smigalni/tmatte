@@ -847,13 +847,13 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     a) Hva skriver programmet ut?
 
-    b) Hvilke nullpunkter har funksjonen \\(f(x)=x^2-5x+6\\)?
+    b) Hvilke nullpunkter har funksjonen \(f(x)=x^2-5x+6\)?
 
     c) Hvilken del av koden beregner diskriminanten?
 
 ??? note "Fasit – oppgave 1.7.4"
 
-    a) \\(2.0\ 3.0\\) (Python skriver tallene som flyttall). b) Nullpunktene er \\(x=2\\) og \\(x=3\\). c) Linjen \\(D=b**2-4*a*c\\).
+    a) \(2.0\ 3.0\) (Python skriver tallene som flyttall). b) Nullpunktene er \(x=2\) og \(x=3\). c) Linjen `D = b**2 - 4*a*c`.
 
 ??? note "Fasit – oppgave 1.7.1"
 
