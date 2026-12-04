@@ -116,7 +116,7 @@ En for-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
     print(faktorer)
     
 
-    Utskriften blir [2, 2, 2, 3, 3, 5]\), altså \(360=2^3\cdot3^2\cdot5\). Hvis det gjenstår en faktor større enn 1 etter prøving opp til kvadratroten, må den være prim.
+    Utskriften blir [2, 2, 2, 3, 3, 5], altså \(360=2^3\cdot3^2\cdot5\). Hvis det gjenstår en faktor større enn 1 etter prøving opp til kvadratroten, må den være prim.
 
     **Svar:**
 
