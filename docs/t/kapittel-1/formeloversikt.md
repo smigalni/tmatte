@@ -15,9 +15,9 @@ For denne boka brukes \((\mathbb N=\{1,2,3,\ldots\})\). Null skrives separat ell
 - Irrasjonale tall: reelle tall som ikke er rasjonale.
 
 Intervall:
-- (a<x<b\): ((a,b))
-- (a\leq x\leq b\): ([a,b])
-- (a<x\leq b\): ((a,b])
+- \(a<x<b\): \(\langle a,b\rangle\)
+- \(a\leq x\leq b\): \([a,b]\)
+- \(a<x\leq b\): \(\langle a,b]\)
 
 ## Regnerekkefølge og fortegn
 
