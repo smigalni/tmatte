@@ -25,7 +25,7 @@ Algebra handler om å regne med bokstaver i tillegg til tall. Bokstavene kan st�
 ## Kapittelavslutning
 
 - [Fasit](fasit.md)
-- [Blandede oppgaver](blandede-oppgaver.md)
-- [Kapittelprøve](kapittelprove.md)
-- [Forberedelse til muntlig](muntlig-forberedelse.md)
-- [Formeloversikt](formeloversikt.md)
+- [2.7 Blandede oppgaver](blandede-oppgaver.md)
+- [2.8 Kapittelprøve](kapittelprove.md)
+- [2.9 Forberedelse til muntlig](muntlig-forberedelse.md)
+- [2.10 Formeloversikt](formeloversikt.md)
