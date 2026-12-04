@@ -1,4 +1,4 @@
-# 3.15 Formeloversikt – funksjoner
+# 3.16 Formeloversikt – funksjoner
 
 ## Funksjonsbegreper
 
