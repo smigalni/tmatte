@@ -1,6 +1,6 @@
 <a id="delkapittel-2-7"></a>
 
-# Blandede oppgaver – algebra
+# 2.7 Blandede oppgaver – algebra – algebra
 
 Her får du oppgaver der du selv må velge hvilken regel eller metode som passer best.
 
