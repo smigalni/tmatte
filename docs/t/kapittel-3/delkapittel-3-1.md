@@ -58,6 +58,19 @@ En verditabell viser noen valgte \(x\)-verdier og de tilhørende funksjonsverdie
 
 !!! question "Oppgave 3.1.1 – Finn funksjonsverdien"
 
+    Figuren viser grafen til funksjonen \(f(x)=3x-2\). Bruk både grafen og funksjonsuttrykket.
+
+    <figure class="math-graph-frame">
+      <svg viewBox="0 0 360 260" role="img" aria-label="Koordinatsystem med grafen y lik 3x minus 2, gjennom punktene 0 minus 2, 1 og 1, og 2 og 4.">
+        <g stroke="#d1d5db" stroke-width="1"><path d="M40 20V230 M80 20V230 M120 20V230 M160 20V230 M200 20V230 M240 20V230 M280 20V230 M320 20V230 M40 30H320 M40 70H320 M40 110H320 M40 150H320 M40 190H320 M40 230H320"/></g>
+        <g stroke="currentColor" stroke-width="2" fill="none"><path d="M40 150H330 M160 230V15"/><path d="M330 150l-8 -4v8z M160 15l-4 8h8z" fill="currentColor"/></g>
+        <path d="M80 230L240 30" stroke="#2563a6" stroke-width="3" fill="none"/>
+        <g fill="#2563a6"><circle cx="160" cy="190" r="4"/><circle cx="200" cy="110" r="4"/><circle cx="240" cy="30" r="4"/></g>
+        <g font-family="Arial,sans-serif" font-size="12" fill="currentColor"><text x="330" y="168">x</text><text x="170" y="20">y</text><text x="154" y="166">0</text><text x="196" y="166">1</text><text x="236" y="166">2</text><text x="20" y="194">−2</text><text x="20" y="114">2</text><text x="20" y="34">4</text><text x="245" y="24">y = 3x − 2</text></g>
+      </svg>
+      <figcaption>Figur 3.1.1. Grafen til \(f(x)=3x-2\). Punktene viser hvordan funksjonsverdiene hører til x-verdiene.</figcaption>
+    </figure>
+
     Bruk funksjonen \(f(x)=3x-2\).
 
     a) Finn \(f(0)\).
