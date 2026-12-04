@@ -4,6 +4,8 @@
 
 Her får du oppgaver der du selv må velge hvilken regel eller metode som passer best.
 
+## Oppgaver
+
 !!! question "Oppgave 2.7.1 – Velg riktig metode"
 
     a) Forenkle \(2(x+3)+4x-5\).
