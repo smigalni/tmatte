@@ -22,22 +22,22 @@ Du skal kunne bevege deg mellom en praktisk situasjon, et funksjonsuttrykk, en v
     Vis at hvert x gir én funksjonsverdi, at punktene fra tabellen ligger på grafen, og at stigningstall og konstantledd kan leses fra uttrykket og grafen.
 
 !!! question "Muntlig oppgave 2 – Andregradsfunksjon"
-    Bruk (f(x)=x^2-4x+3). Finn nullpunkter og bunnpunkt, og forklar hvordan du kan bruke både faktorform og ekstremalform.
+    Bruk \((f(x)=x^2-4x+3)\). Finn nullpunkter og bunnpunkt, og forklar hvordan du kan bruke både faktorform og ekstremalform.
 
 ??? note "Momenter i et godt svar"
-    Faktorform er ((x-1)(x-3)), så nullpunktene er 1 og 3. Ekstremalform er ((x-2)^2-1), så bunnpunktet er ((2,-1)).
+    Faktorform er \(((x-1)(x-3))\), så nullpunktene er 1 og 3. Ekstremalform er \(((x-2)^2-1)\), så bunnpunktet er \(((2,-1))\).
 
 !!! question "Muntlig oppgave 3 – Tredjegradsfunksjon"
-    Forklar hva som kjennetegner en tredjegradsfunksjon. Bruk (g(x)=x^3-4x) til å vise faktorisering, nullpunkter og fortegn.
+    Forklar hva som kjennetegner en tredjegradsfunksjon. Bruk \((g(x)=x^3-4x)\) til å vise faktorisering, nullpunkter og fortegn.
 
 ??? note "Momenter i et godt svar"
-    (g(x)=x(x-2)(x+2)). Forklar at grafen kan krysse x-aksen ved tre nullpunkter, og undersøk fortegn i intervallene mellom dem.
+    \((g(x)=x(x-2)(x+2))\). Forklar at grafen kan krysse x-aksen ved tre nullpunkter, og undersøk fortegn i intervallene mellom dem.
 
 !!! question "Muntlig oppgave 4 – Modellering"
-    En kostnad beskrives av (K(x)=500+25x). Forklar hva variablene betyr, hvordan du kan finne kostnaden for en bestemt produksjon, og hvorfor modellen ikke nødvendigvis gir mening for alle x-verdier.
+    En kostnad beskrives av \((K(x)=500+25x)\). Forklar hva variablene betyr, hvordan du kan finne kostnaden for en bestemt produksjon, og hvorfor modellen ikke nødvendigvis gir mening for alle x-verdier.
 
 ??? note "Momenter i et godt svar"
-    Tolk konstantleddet som fast kostnad og stigningstallet som kostnad per enhet. Begrunn at produksjonsmengden normalt er (x\geq0), ofte heltall.
+    Tolk konstantleddet som fast kostnad og stigningstallet som kostnad per enhet. Begrunn at produksjonsmengden normalt er \((x\geq0)\), ofte heltall.
 
 ## Kjennetegn på en god muntlig framføring
 
