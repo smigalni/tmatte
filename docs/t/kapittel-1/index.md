@@ -21,6 +21,12 @@ Tall er grunnlaget for mye av matematikken. I dette kapittelet arbeider vi både
 - [1.4 Kvadratrøtter](delkapittel-1-4.md)
 - [1.5 Primtall og primtallsfaktorisering](delkapittel-1-5.md)
 - [1.6 Tallfølger og figurtall](delkapittel-1-6.md)
-- [1.7 Programmering med løkker](delkapittel-1-7.md)
+- [Programmering](programmering.md)
+
+## Kapittelavslutning
+
 - [Fasit](fasit.md)
-- [Før du går videre](oppsummering.md)
+- [Blandede oppgaver](blandede-oppgaver.md)
+- [Kapittelprøve](kapittelprove.md)
+- [Forberedelse til muntlig](muntlig-forberedelse.md)
+- [Formeloversikt](formeloversikt.md)
