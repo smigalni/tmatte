@@ -36,7 +36,7 @@ I dette kapittelet arbeider vi særlig med polynomfunksjoner av første, andre o
 ## Kapittelavslutning
 
 - [Fasit](fasit.md)
-- [Blandede oppgaver](blandede-oppgaver.md)
-- [Kapittelprøve](kapittelprove.md)
-- [Forberedelse til muntlig](muntlig-forberedelse.md)
-- [Formeloversikt](formeloversikt.md)
+- [3.13 Blandede oppgaver](blandede-oppgaver.md)
+- [3.14 Kapittelprøve](kapittelprove.md)
+- [3.15 Forberedelse til muntlig](muntlig-forberedelse.md)
+- [3.16 Formeloversikt](formeloversikt.md)
