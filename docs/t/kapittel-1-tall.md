@@ -47,19 +47,25 @@ Tallet \(\sqrt2\) er reelt, men ikke rasjonalt. Det kan ikke skrives nøyaktig s
 
     \(-8\) er et heltall. Det er ikke naturlig.
 
-    **Svar:** \(\underline{\underline{-8\in\mathbb Z}}\)
+    **Svar:**
+
+    \(\underline{\underline{-8\in\mathbb Z}}\)
 
     **b)** \(\frac34\)
 
     Tallet er en brøk mellom heltall, men ikke et heltall.
 
-    **Svar:** \(\underline{\underline{\frac34\in\mathbb Q}}\)
+    **Svar:**
+
+    \(\underline{\underline{\frac34\in\mathbb Q}}\)
 
     **c)** \(\sqrt{11}\)
 
     11 er ikke et kvadrattall. Kvadratroten kan derfor ikke skrives som en brøk mellom heltall.
 
-    **Svar:** \(\underline{\underline{\sqrt{11}\in\mathbb R}}\)
+    **Svar:**
+
+    \(\underline{\underline{\sqrt{11}\in\mathbb R}}\)
 
 !!! question "Oppgave 1.1.1 – Plasser tallene"
 
@@ -149,7 +155,9 @@ På en tallinje viser en markering om endepunktet er med. En fylt markering bety
     -2\le x<5
     \]
 
-    **Svar:** \(\underline{\underline{-2\le x<5}}\)
+    **Svar:**
+
+    \(\underline{\underline{-2\le x<5}}\)
 
 !!! example "Eksempel 1.2.2 – Fra ulikhet til intervall"
 
@@ -157,7 +165,9 @@ På en tallinje viser en markering om endepunktet er med. En fylt markering bety
 
     Vi tar med alle reelle tall som er større enn 3. Tallet 3 er ikke med, og intervallet fortsetter mot uendelig.
 
-    **Svar:** \(\underline{\underline{x\in\langle3,\infty\rangle}}\)
+    **Svar:**
+
+    \(\underline{\underline{x\in\langle3,\infty\rangle}}\)
 
 ### Listeform
 
@@ -169,7 +179,9 @@ Listeform bruker vi når vi skal skrive opp elementene i en mengde. Det er særl
 
     Heltallene må være større enn \(-2\), og de kan være lik 4.
 
-    **Svar:** \(\underline{\underline{\{-1,0,1,2,3,4\}}}\)
+    **Svar:**
+
+    \(\underline{\underline{\{-1,0,1,2,3,4\}}}\)
 
     Merk at intervallet inneholder uendelig mange reelle tall. Listeformen over viser bare heltallene i intervallet.
 
@@ -250,7 +262,9 @@ Regnerekkefølgen bestemmer hvilken operasjon vi utfører først. Potenser regne
     8-8=0
     \]
 
-    **Svar:** \(\underline{\underline{0}}\)
+    **Svar:**
+
+    \(\underline{\underline{0}}\)
 
 ### Potensregler
 
@@ -300,7 +314,9 @@ Når vi multipliserer potenser med samme grunntall, legger vi sammen eksponenten
     2^3\cdot2^5=2^{3+5}=2^8.
     \]
 
-    **Svar:** \(\underline{\underline{2^8}}\)
+    **Svar:**
+
+    \(\underline{\underline{2^8}}\)
 
 !!! example "Eksempel 1.3.3 – Negativ eksponent"
 
@@ -312,7 +328,9 @@ Når vi multipliserer potenser med samme grunntall, legger vi sammen eksponenten
     5^{-2}=\frac{1}{5^2}=\frac1{25}.
     \]
 
-    **Svar:** \(\underline{\underline{\frac1{25}}}\)
+    **Svar:**
+
+    \(\underline{\underline{\frac1{25}}}\)
 
 !!! question "Oppgave 1.3.1 – Regnerekkefølge"
 
@@ -384,7 +402,9 @@ Vi kan forenkle røtter ved å skrive tallet under rottegnet som et produkt der 
     \sqrt{72}=\sqrt{36\cdot2}=\sqrt{36}\cdot\sqrt2=6\sqrt2.
     \]
 
-    **Svar:** \(\underline{\underline{6\sqrt2}}\)
+    **Svar:**
+
+    \(\underline{\underline{6\sqrt2}}\)
 
 !!! example "Eksempel 1.4.2 – Regn med røtter"
 
@@ -406,7 +426,9 @@ Vi kan forenkle røtter ved å skrive tallet under rottegnet som et produkt der 
     2\sqrt3+3\sqrt3=5\sqrt3.
     \]
 
-    **Svar:** \(\underline{\underline{5\sqrt3}}\)
+    **Svar:**
+
+    \(\underline{\underline{5\sqrt3}}\)
 
 !!! question "Oppgave 1.4.1 – Forenkle røttene"
 
@@ -460,7 +482,9 @@ Alle naturlige tall større enn 1 kan skrives som et produkt av primtall. Dette 
     84=2\cdot2\cdot3\cdot7=2^2\cdot3\cdot7.
     \]
 
-    **Svar:** \(\underline{\underline{84=2^2\cdot3\cdot7}}\)
+    **Svar:**
+
+    \(\underline{\underline{84=2^2\cdot3\cdot7}}\)
 
 Primtallsfaktorisering kan brukes til å finne felles faktorer, forkorte brøker og undersøke delelighet.
 
@@ -516,7 +540,9 @@ Når vi nummererer leddene med \(n=1,2,3,\ldots\), kan vi ofte finne et uttrykk 
 
     Kontroll: Når \(n=4\), får vi \(a_4=3\cdot4+2=14\).
 
-    **Svar:** \(\underline{\underline{a_n=3n+2}}\)
+    **Svar:**
+
+    \(\underline{\underline{a_n=3n+2}}\)
 
 ### Figurtall
 
@@ -566,7 +592,9 @@ K_n=n^2.
     T_{10}=\frac{10\cdot11}{2}=55.
     \]
 
-    **Svar:** \(\underline{\underline{T_{10}=55}}\)
+    **Svar:**
+
+    \(\underline{\underline{T_{10}=55}}\)
 
 !!! question "Oppgave 1.6.1 – Finn mønsteret"
 
@@ -853,6 +881,8 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     d) \(\frac{3\cdot8^2-8}{2}=92\).
 
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 !!! question "Oppgave 1.7.4 – Les Python-kode for nullpunkter"
 
     Programmet bruker diskriminanten til å finne nullpunktene til en andregradsfunksjon.
@@ -881,7 +911,11 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
 ??? note "Fasit – oppgave 1.7.4"
 
-    a) \(2.0\ 3.0\) (Python skriver tallene som flyttall). b) Nullpunktene er \(x=2\) og \(x=3\). c) Linjen `D = b**2 - 4*a*c`.
+    a) \(2.0\ 3.0\) (Python skriver tallene som flyttall).
+
+    b) Nullpunktene er \(x=2\) og \(x=3\).
+
+    c) Linjen `D = b**2 - 4*a*c`.
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
