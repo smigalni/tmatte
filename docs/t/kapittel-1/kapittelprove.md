@@ -7,8 +7,9 @@ Vis mellomregning og begrunn svarene. Oppgavene dekker tallmengder, intervaller,
 
 ??? note "Fasit – oppgave 1.P.1"
 
-    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
     (-7\in\mathbb Z), (0\in\mathbb Z), (\frac34\in\mathbb Q), (\sqrt{16}=4\in\mathbb N), og (\sqrt7\in\mathbb R\setminus\mathbb Q).
+
+    **Svar:** \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 !!! question "Oppgave 1.P.2 – Regning"
 
@@ -24,21 +25,22 @@ Vis mellomregning og begrunn svarene. Oppgavene dekker tallmengder, intervaller,
 
 ??? note "Fasit – oppgave 1.P.2"
 
-    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
-
     a) (-16+16=0).
 
     b) (3^{2-1+4}=3^5=243).
 
     c) (6\sqrt3-2\sqrt3=4\sqrt3).
 
+    **Svar:** \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
 !!! question "Oppgave 1.P.3 – Primtallsfaktorisering"
     Primtallsfaktoriser 840. Bruk faktoriseringen til å bestemme det minste positive tallet du må multiplisere 840 med for å få et kvadrattall.
 
 ??? note "Fasit – oppgave 1.P.3"
 
-    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
     (840=2^3\cdot3\cdot5\cdot7). Oddetallseksponentene må gjøres partall, så vi multipliserer med (2\cdot3\cdot5\cdot7=210). Da blir produktet (2^4\cdot3^2\cdot5^2\cdot7^2).
+
+    **Svar:** \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 !!! question "Oppgave 1.P.4 – Tallfølge"
     En tallfølge starter (5,9,13,17,\ldots).
@@ -55,10 +57,10 @@ Vis mellomregning og begrunn svarene. Oppgavene dekker tallmengder, intervaller,
 
 ??? note "Fasit – oppgave 1.P.4"
 
-    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
-
     a) (21,25,29).
 
     b) (a_n=5+4(n-1)=4n+1).
 
     c) (4n+1=101\Rightarrow n=25).
+
+    **Svar:** \(\underline{\underline{\text{Svarene står i punktene over}}}\)

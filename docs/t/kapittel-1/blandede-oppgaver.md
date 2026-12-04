@@ -21,8 +21,6 @@ Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primt
 
 ??? note "Fasit – oppgave 1.8.1"
 
-    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
-
     a) (-3,0,\sqrt9,4).
 
     b) Alle unntatt (sqrt5).
@@ -30,6 +28,8 @@ Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primt
     c) (\{\frac12,\sqrt5\}).
 
     d) ( \\langle-2,4] ).
+
+    **Svar:** \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 !!! question "Oppgave 1.8.2 – Regn smart"
 
@@ -49,8 +49,6 @@ Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primt
 
 ??? note "Fasit – oppgave 1.8.2"
 
-    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
-
     a) (-9+9=0).
 
     b) (2^{5+3-4}=2^4=16).
@@ -58,6 +56,8 @@ Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primt
     c) (6\sqrt2).
 
     d) (360=2^3\cdot3^2\cdot5).
+
+    **Svar:** \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 !!! question "Oppgave 1.8.3 – Figurtall og generalisering"
     Et mønster består av kvadrater på rekke. Figur 1 har 4 fyrstikker, og hver ny figur deler én side med den forrige.
@@ -74,5 +74,6 @@ Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primt
 
 ??? note "Fasit – oppgave 1.8.3"
 
-    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
     Hver ny rute tilfører 3 fyrstikker. Tallfølgen er (4,7,10,13,\ldots), så (F(n)=4+3(n-1)=3n+1). (F(25)=76).
+
+    **Svar:** \(\underline{\underline{\text{Svarene står i punktene over}}}\)
