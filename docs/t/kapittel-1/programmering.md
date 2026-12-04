@@ -56,7 +56,7 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
     \\frac{100\\cdot101}{2}=5050.
     \\]
 
-    **Svar:** \\(\\underline{\\underline{5050}}\\)
+    __Svar:__ \\(\\underline{\\underline{\\text{5050}}}\\)
 
 !!! question "Oppgave 1.7.2 – Undersøk potenser"
 
@@ -80,7 +80,7 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
 
     For del b kan en `while`-løkke starte med `n = 1` og øke eksponenten så lenge `2**n <= 500`. Verdiene for del a er 2, 4, 8, 16, 32, 64, 128, 256, 512 og 1024.
 
-    **Svar:** \\(\\underline{\\underline{2^n}}\\) for eksponentene 1 til 10.
+    __Svar:__ \\(\\underline{\\underline{\\text{2, 4, 8, 16, 32, 64, 128, 256, 512, 1024}}}\\)
 
 !!! question "Oppgave 1.7.3 – Primtallsfaktorisering"
 
@@ -116,7 +116,7 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
 
     Utskriften blir `[2, 2, 2, 3, 3, 5]`, altså \\(360=2^3\\cdot3^2\\cdot5\\). Hvis det gjenstår en faktor større enn 1 etter prøving opp til kvadratroten, må den være prim.
 
-    **Svar:** \\(\\underline{\\underline{360=2^3\\cdot3^2\\cdot5}}\\).
+    __Svar:__ \\(\\underline{\\underline{360=2^3\\cdot3^2\\cdot5}}\\).
 
 !!! question "Oppgave 1.7.4 – Tallfølge og figurtall"
 
@@ -139,7 +139,7 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
     \\]
     Programmet skal derfor skrive ut summen 650.
 
-    **Svar:** \\(\\underline{\\underline{650}}\\).
+    __Svar:__ \\(\\underline{\\underline{\\text{650}}}\\).
 
 !!! question "Oppgave 1.7.5 – Kvadratrøtter og kontroll"
 
@@ -162,4 +162,4 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
             print(n)
     ```
 
-    Programmet skriver ut 23, 24, 25, 26, 27 og 28. Dermed er de hele tallene mellom \\(\\sqrt{500}\\) og \\(\\sqrt{800}\\) 23, 24, 25, 26, 27 og 28.
+    Programmet skriver ut 23, 24, 25, 26, 27 og 28. Dermed er de hele tallene mellom \\(\\sqrt{500}\\) og \\(\\sqrt{800}\\) 23, 24, 25, 26, 27 og 28.\n\n    __Svar:__ \\(\\underline{\\underline{\\text{23, 24, 25, 26, 27, 28}}}\\)
