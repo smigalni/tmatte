@@ -18,7 +18,7 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Bruk korrekt MathJax, vis mellomregning trinnvis og ikke hopp over viktige steg for elever.
 - Endelige svar skal dobbeltunderstrekes med MathJax når dette er standarden på siden.
 - Behold oppgavenivåer, nummerering og kapittelstruktur. Ikke lag nye kategorier uten at brukeren ber om det.
-- Kontroller fasit, fortegn, parenteser, definisjonsmengder og samsvar mellom oppgaver og svar.
+- Kontroller matematisk korrekthet, fortegn, parenteser, definisjonsmengder og samsvar mellom oppgaver og svar. Fasitplassering og fasitstruktur styres utelukkende av den felles standarden i MathPlatform.
 - Følg Zensical-konfigurasjonen og eksisterende navigasjon. Ikke finn opp en ny stil for hver side.
 
 ## Obligatorisk standard for oppgaver og figurer
@@ -28,7 +28,6 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Alle koordinatsystemer skal ha tydelige pilspisser på aksene og etikettene x og y. Tallinjer skal vise retning med pilspisser og ha relevant variabelnavn.
 - Figurer skal ha korrekt skala, lesbare akseverdier, tydelige markeringer og matematisk riktig kurve/geometri. Ikke lever en skisse som mangler nødvendige akseetiketter eller retning.
 - Boka skal ha én integrert kapittelstruktur. Ikke lag separate elev- og lærerhefter.
-- Hovedregelen er skjult fasitboks rett etter hver oppgave. Samlet fasit på egen side/etter et helt sett er bare tillatt for et bevisst blandet oppgavesett eller en kapittelprøve, og skal følge felles bokstrukturstandard. T-mattes dokumenterte unntak for blandede algebraoppgaver er beskrevet i MathPlatform.
 - Kapittelstrukturen skal følge R1-boka: en oversiktlig kapittelinngang med læringsmål og tydelig inndeling i delkapitler/temaer. Hvert delkapittel skal ha teori, regler, gjennomarbeidede eksempler, oppgaver og fasit der det er naturlig.
 - Trykk/PDF skal være lesbar og ha samme faglige innhold som nettversjonen. Kontroller sideskift, figurer og fasitvisning i utskrift.
 - Disse kravene skal kontrolleres automatisk der det er mulig, og deretter visuelt i nettvisning og utskrift. En grønn CI-kontroll erstatter ikke visuell kontroll.
@@ -61,7 +60,7 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Hvert kapittel skal ha sin egen mappe under `docs/t/`, for eksempel `docs/t/kapittel-1/`.
 - Hver kapittelmappe skal inneholde en `index.md` med kapitteltittel, læringsmål, kort introduksjon og lenker til delkapitlene.
 - Hvert delkapittel skal være en egen Markdown-fil med kapittelnummer i overskriften, for eksempel `delkapittel-1-1.md` med overskriften `1.1`.
-- Fasit, kapitteloppsummering, prøveforberedelse og andre egne ressurser skal ligge som separate sider når de er egne navigasjonspunkter. Fasitplassering skal følge den felles bokstrukturstandarden; en separat fasitside er ikke standard for vanlige delkapitteloppgaver.
+- Fasit, kapitteloppsummering, prøveforberedelse og andre egne ressurser skal følge felles bokstrukturstandard i MathPlatform.
 - Zensical-navigasjonen skal vise kapitteloversikten og alle delkapitlene som faktiske undersider i riktig rekkefølge. Ikke bruk ankerlenker eller flere menypunkter som peker til samme fil.
 - Ikke gå tilbake til én stor Markdown-fil per kapittel. Ikke opprett en monolittisk kapittelside som inneholder alle delkapitlene.
 - Ved flytting eller oppdeling skal eksisterende teori, eksempler, oppgaver, fasiter, figurer, oppgavenumre og ID-er bevares. Flytt innhold målrettet; ikke regenerer eller skriv om faginnhold som del av strukturarbeidet.
@@ -75,6 +74,6 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Skriv alltid symbolnavn og betydning i ord, og vis minst ett konkret eksempel på hva symbolet representerer.
 - Når symboler uttrykker en sammenheng mellom mengder eller objekter, skal sammenhengen visualiseres når det gir bedre forståelse (for eksempel mengder som sirkler inni hverandre), og forklares med ord. En figur skal ha forklarende bildetekst og alternativ tekst.
 - Skill tydelig mellom definisjon, symbol og eksempel. Ikke anta at eleven kjenner standardnotasjon fra tidligere skoleår.
-- Definer konvensjoner eksplisitt når flere varianter finnes. For naturlige tall bruker denne boka \\(\\mathbb N=\\{1,2,3,\\ldots\\}\\) (uten null) og \\(\\mathbb N_0=\\{0,1,2,3,\\ldots\\}\\) (med null). Forklar forskjellen første gang begge er relevante.
+- Definer konvensjoner eksplisitt når flere varianter finnes. For naturlige tall bruker denne boka \\(\\mathbb N=\\{1,2,3,\\ldots\\}\\) (uten null). Ikke bruk \\(\\mathbb N_0\\) i denne boka; skriv null separat når det trengs.
 - Når en ny notasjon brukes i oppgaver, skal den være forklart i teorien før eleven møter den i oppgavene.
 - Ved faglig review skal vi lete aktivt etter uforklarte symboler, implisitte forkunnskaper og notasjon som brukes før den er introdusert.
