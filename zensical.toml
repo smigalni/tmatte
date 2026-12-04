@@ -57,7 +57,6 @@ nav = [
       { "3.9 Velg representasjon og metode" = "t/kapittel-3/delkapittel-3-9.md" },
       
       { "3.11 Målrettet trening: definisjonsmengde, parameter og funksjonsuttrykk" = "t/kapittel-3/delkapittel-3-11.md" },
-      { "3.11 Målrettet trening: definisjonsmengde, parameter og funksjonsuttrykk" = "t/kapittel-3/delkapittel-3-11.md" },
       { "3.12 Oppsummering" = "t/kapittel-3/delkapittel-3-12.md" },
       { "Fasit" = "t/kapittel-3/fasit.md" },
       { "Blandede oppgaver" = "t/kapittel-3/blandede-oppgaver.md" },
