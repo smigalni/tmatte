@@ -67,3 +67,6 @@
     d) Finn produksjonsmengden som gir størst overskudd.
 
     e) Forklar hvorfor modellen bare bør brukes for relevante, ikke-negative produksjonsmengder.
+
+
+[Åpne fasit for kapittelet](fasit.md#fasit).
