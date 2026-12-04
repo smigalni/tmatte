@@ -43,13 +43,22 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
     Skriv et program som beregner summen \\(1+2+3+\\cdots+100\\).
 
 
+
     a) Bruk en \\(for\\)-løkke.
 
+
+   
+
     b) Skriv programmet på nytt med en \\(while\\)-løkke.
+
+
+   
 
     c) Kontroller svaret ved å bruke formelen for summen av de første positive heltallene.
 
 ??? note "Fasit – oppgave 1.7.1"
+
+    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
 
     Begge programmene skal gi 5050. Kontroll:
     \\[
@@ -63,13 +72,22 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
     Skriv et program som skriver ut \\(2^1,2^2,\\ldots,2^{10}\\).
 
 
+
     a) Skriv ut både eksponenten og potensverdien.
 
+
+   
+
     b) Endre programmet slik at det stopper når potensverdien blir større enn 500.
+
+
+   
 
     c) Forklar hvordan du kan kontrollere at programmet følger potensregelen \\(2^m\\cdot2^n=2^{m+n}\\).
 
 ??? note "Fasit – oppgave 1.7.2"
+
+    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
 
     En mulig løsning:
 
@@ -87,13 +105,22 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
     Skriv et program som finner primtallsfaktorene til et positivt heltall.
 
 
+
     a) Test programmet på 360.
 
+
+   
+
     b) Skriv faktorene som en liste.
+
+
+   
 
     c) Forklar hvorfor du kan stoppe når prøvedivisoren er større enn kvadratroten av tallet som står igjen.
 
 ??? note "Fasit – oppgave 1.7.3"
+
+    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
 
     En mulig løsning:
 
@@ -123,15 +150,27 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
     En tallfølge starter med 4 og øker med 3 for hvert ledd.
 
 
+
     a) Skriv et program som lager de 20 første leddene.
+
+
+   
 
     b) La programmet summere leddene.
 
+
+   
+
     c) Sammenlign programresultatet med formelen for en aritmetisk følge.
+
+
+   
 
     d) Forklar hvordan samme framgangsmåte kan brukes til å undersøke antall elementer i et figurtall.
 
 ??? note "Fasit – oppgave 1.7.4"
+
+    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
 
     Ledd nummer \\(n\\) er \\(a_n=4+3(n-1)=3n+1\\). De 20 leddene summerer til
     \\[
@@ -146,13 +185,22 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
     Skriv et program som finner alle heltall \\(n\\) fra 1 til 100 der \\(500<n^2<800\\).
 
 
+
     a) Skriv programmet.
 
+
+   
+
     b) Bruk resultatet til å avgrense hvilke heltall som ligger mellom \\(\\sqrt{500}\\) og \\(\\sqrt{800}\\).
+
+
+   
 
     c) Forklar hvorfor programmet kan kontrollere en påstand, men ikke er en erstatning for en matematisk begrunnelse.
 
 ??? note "Fasit – oppgave 1.7.5"
+
+    **Svar:** \\(\\underline{\\underline{\\text{Svarene står i punktene over}}}\\)
 
     En mulig løsning:
 
