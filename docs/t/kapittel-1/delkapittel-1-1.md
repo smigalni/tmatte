@@ -7,9 +7,6 @@ Tall kan deles inn i ulike mengder. Hvilken tallmengde et tall tilhører, fortel
 !!! important "De viktigste tallmengdene"
 
     **Naturlige tall**: \(\mathbb N=\{1,2,3,\ldots\}\). I denne boka bruker vi \(\mathbb N\) om naturlige tall uten null.
-
-    **Naturlige tall med null**: \(\mathbb N_0=\{0,1,2,3,\ldots\}\). Indeksen 0 viser at null er med.
-
     **Heltall**: \(\mathbb Z=\{\ldots,-2,-1,0,1,2,\ldots\}\). Symbolet \(\mathbb Z\) kommer fra det tyske ordet *Zahlen*, som betyr tall.
 
     **Rasjonale tall**: \(\mathbb Q\) er tall som kan skrives som en brøk \(\frac ab\), der \(a,b\in\mathbb Z\) og \(b\ne0\). Symbolet \(\mathbb Q\) viser til kvotient, altså en brøk.
