@@ -21,6 +21,11 @@ Algebra handler om å regne med bokstaver i tillegg til tall. Bokstavene kan st�
 - [2.4 Faktorisering](delkapittel-2-4.md)
 - [2.5 Algebraiske brøkuttrykk](delkapittel-2-5.md)
 - [2.6 Likninger og faktorisering](delkapittel-2-6.md)
-- [2.7 Blandede oppgaver](delkapittel-2-7.md)
+
+## Kapittelavslutning
+
 - [Fasit](fasit.md)
-- [Før prøven](oppsummering.md)
+- [Blandede oppgaver](blandede-oppgaver.md)
+- [Kapittelprøve](kapittelprove.md)
+- [Forberedelse til muntlig](muntlig-forberedelse.md)
+- [Formeloversikt](formeloversikt.md)
