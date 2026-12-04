@@ -45,3 +45,6 @@ Her får du oppgaver der du selv må velge hvilken regel eller metode som passer
     b) Forkort uttrykket hvis det er mulig.
 
     c) Oppgi hvilke verdier av \(x\) som ikke er tillatt i det opprinnelige uttrykket.
+
+
+[Åpne fasit for kapittelet](fasit.md#fasit).
