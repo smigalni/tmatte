@@ -2,6 +2,8 @@
 
 Vis mellomregning og begrunn svarene. Oppgavene dekker tallmengder, intervaller, regning, røtter, primtallsfaktorisering, tallfølger og figurtall.
 
+## Oppgaver
+
 !!! question "Oppgave 1.9.1 – Tallmengder"
     Plasser hvert tall i den minste tallmengden det tilhører: \(( -7,\;0,\;\frac34,\;\sqrt{16},\;\sqrt7)\). Bruk \((\mathbb N,\mathbb Z,\mathbb Q,\mathbb R)\), og forklar hvorfor \((\sqrt7)\) ikke er rasjonalt.
 
