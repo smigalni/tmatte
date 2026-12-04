@@ -77,3 +77,15 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Definer konvensjoner eksplisitt når flere varianter finnes. For naturlige tall bruker denne boka \\(\\mathbb N=\\{1,2,3,\\ldots\\}\\) (uten null). Ikke bruk \\(\\mathbb N_0\\) i denne boka; skriv null separat når det trengs.
 - Når en ny notasjon brukes i oppgaver, skal den være forklart i teorien før eleven møter den i oppgavene.
 - Ved faglig review skal vi lete aktivt etter uforklarte symboler, implisitte forkunnskaper og notasjon som brukes før den er introdusert.
+
+
+## Bindende avslutning på alle kapitler og programmering
+
+- Alle kapitler avsluttes med fire egne sider i denne faste rekkefølgen: **Blandede oppgaver → Kapittelprøve → Forberedelse til muntlig → Formeloversikt**.
+- Blandede oppgaver skal hente stoff fra hele kapittelet og kreve at eleven velger metode selv.
+- Kapittelprøven skal dekke kapittelets læringsmål og gi skriftlig prøvetrening.
+- Muntlig forberedelse er obligatorisk. Den skal inneholde konkrete muntlige oppgaver, begreper eleven må kunne forklare, og kjennetegn på gode svar.
+- Formeloversikten skal samle kapittelets regler, formler, definisjoner og nødvendige vilkår. Den skal være siste side i kapittelet.
+- Ikke sett en egen oppsummeringsside eller andre ressurser mellom disse fire sidene. En kort oppsummering kan inngå i formeloversikten.
+- Et programmeringsdelkapittel skal hete nøyaktig **Programmering**. Oppgavene skal bruke kode til å løse, undersøke eller kontrollere matematiske problemer fra hele det aktuelle kapittelet, ikke bare trene på programmeringssyntaks.
+- Følg den felles standarden i MathPlatform dersom denne lokale instruksjonen og fellesstandarden skulle avvike.
