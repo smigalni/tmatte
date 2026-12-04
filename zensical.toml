@@ -23,9 +23,12 @@ nav = [
       { "1.4 Kvadratrøtter" = "t/kapittel-1/delkapittel-1-4.md" },
       { "1.5 Primtall og primtallsfaktorisering" = "t/kapittel-1/delkapittel-1-5.md" },
       { "1.6 Tallfølger og figurtall" = "t/kapittel-1/delkapittel-1-6.md" },
-      { "1.7 Programmering med løkker" = "t/kapittel-1/delkapittel-1-7.md" },
+      { "Programmering" = "t/kapittel-1/programmering.md" },
       { "Fasit" = "t/kapittel-1/fasit.md" },
-      { "Før du går videre" = "t/kapittel-1/oppsummering.md" }
+      { "Blandede oppgaver" = "t/kapittel-1/blandede-oppgaver.md" },
+      { "Kapittelprøve" = "t/kapittel-1/kapittelprove.md" },
+      { "Forberedelse til muntlig" = "t/kapittel-1/muntlig-forberedelse.md" },
+      { "Formeloversikt" = "t/kapittel-1/formeloversikt.md" }
     ] },
     { "Kapittel 2 – Algebra" = [
       { "Kapitteloversikt" = "t/kapittel-2/index.md" },
@@ -35,9 +38,11 @@ nav = [
       { "2.4 Faktorisering" = "t/kapittel-2/delkapittel-2-4.md" },
       { "2.5 Algebraiske brøkuttrykk" = "t/kapittel-2/delkapittel-2-5.md" },
       { "2.6 Likninger og faktorisering" = "t/kapittel-2/delkapittel-2-6.md" },
-      { "2.7 Blandede oppgaver" = "t/kapittel-2/delkapittel-2-7.md" },
       { "Fasit" = "t/kapittel-2/fasit.md" },
-      { "Før prøven" = "t/kapittel-2/oppsummering.md" }
+      { "Blandede oppgaver" = "t/kapittel-2/blandede-oppgaver.md" },
+      { "Kapittelprøve" = "t/kapittel-2/kapittelprove.md" },
+      { "Forberedelse til muntlig" = "t/kapittel-2/muntlig-forberedelse.md" },
+      { "Formeloversikt" = "t/kapittel-2/formeloversikt.md" }
     ] },
     { "Kapittel 3 – Funksjoner" = [
       { "Kapitteloversikt" = "t/kapittel-3/index.md" },
@@ -50,10 +55,15 @@ nav = [
       { "3.7 Funksjoner i praktiske situasjoner" = "t/kapittel-3/delkapittel-3-7.md" },
       { "3.8 Nullpunkter, fortegn og ulikheter" = "t/kapittel-3/delkapittel-3-8.md" },
       { "3.9 Velg representasjon og metode" = "t/kapittel-3/delkapittel-3-9.md" },
-      { "3.10 Blandet trening" = "t/kapittel-3/delkapittel-3-10.md" },
+      
+      { "3.11 Målrettet trening: definisjonsmengde, parameter og funksjonsuttrykk" = "t/kapittel-3/delkapittel-3-11.md" },
       { "3.11 Målrettet trening: definisjonsmengde, parameter og funksjonsuttrykk" = "t/kapittel-3/delkapittel-3-11.md" },
       { "3.12 Oppsummering" = "t/kapittel-3/delkapittel-3-12.md" },
-      { "Fasit" = "t/kapittel-3/fasit.md" }
+      { "Fasit" = "t/kapittel-3/fasit.md" },
+      { "Blandede oppgaver" = "t/kapittel-3/blandede-oppgaver.md" },
+      { "Kapittelprøve" = "t/kapittel-3/kapittelprove.md" },
+      { "Forberedelse til muntlig" = "t/kapittel-3/muntlig-forberedelse.md" },
+      { "Formeloversikt" = "t/kapittel-3/formeloversikt.md" }
     ] },
     { "Udir- og eksamenskontroll" = "t/kontroll-kapittel-3-udir-eksamen.md" }
   ] }
