@@ -83,6 +83,22 @@ En verditabell viser noen valgte \(x\)-verdier og de tilhørende funksjonsverdie
 
     e) Hvilken av verdiene \(x=-1,0,1,2\) gir funksjonsverdien 4?
 
+
+
+!!! note "Fasit 3.1.1"
+
+    a) \(f(0)=3\cdot0-2=-2\).
+
+        b) \(f(2)=3\cdot2-2=4\).
+
+        c) \(f(-3)=3\cdot(-3)-2=-11\).
+
+        d) \(f(5)=3\cdot5-2=13\).
+
+        e) \(3x-2=4\Rightarrow x=2\).
+
+        **Svar:** a) −2, b) 4, c) −11, d) 13, e) \(x=2\).
+
 !!! question "Oppgave 3.1.2 – Les av en verditabell"
 
     Tabellen viser noen verdier av en funksjon.
@@ -252,6 +268,20 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
 ### D. Tren på å oversette mellom tekst, tabell, formel og graf
 
+
+
+!!! note "Fasit 3.1.2"
+
+    a) \(f(2)=-3\).
+
+        b) \(x=-1\).
+
+        c) Funksjonsverdien minker med 2.
+
+        d) \(f(x)=-2x+1\).
+
+        **Svar:** −3, −1, −2 og \(f(x)=-2x+1\).
+
 !!! question "Oppgave 3.1.3 – Hva skjer med y?"
 
     Skriv om \(y\) dobles, halveres eller firedobles.
@@ -266,6 +296,12 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     e) \(y\) er omvendt proporsjonal med \(x\), og \(x\) firedobles.
 
+
+
+!!! note "Fasit 3.1.3"
+
+    a) \(y\) dobles. b) \(y\) halveres. c) \(y\) halveres. d) \(y\) dobles. e) \(y\) blir en firedel.
+
 !!! question "Oppgave 3.1.4 – Finn konstanten"
 
     a) \(y\) er proporsjonal med \(x\). Når \(x=4\), er \(y=20\). Finn \(k\) og skriv formelen.
@@ -279,6 +315,18 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
     d) For den omvendt proporsjonale sammenhengen i
 
     b), finn \(y\) når \(x=12\).
+
+
+
+!!! note "Fasit 3.1.4"
+
+    a) \(k=20/4=5\), altså \(y=5x\).
+
+        b) \(k=3\cdot8=24\), altså \(y=24/x\).
+
+        c) \(y=5\cdot7=35\).
+
+        d) \(y=24/12=2\).
 
 !!! question "Oppgave 3.1.5 – Finn sammenhengen fra tabellen"
 
@@ -304,6 +352,20 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
     e) Finn \(y\) når \(x=10\) i begge sammenhengene.
 
+
+
+!!! note "Fasit 3.1.5"
+
+    a) Tabell A viser proporsjonalitet.
+
+        b) Tabell B viser omvendt proporsjonalitet.
+
+        c) A: \(y/x=4\). B: \(xy=16\).
+
+        d) A: \(y=4x\). B: \(y=16/x\).
+
+        e) Når \(x=10\): A gir \(y=40\), B gir \(y=1,6\).
+
 !!! question "Oppgave 3.1.6 – Hvilken graf passer?"
 
     Bruk figur 3.1.3 og figur 3.1.4.
@@ -317,6 +379,20 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
     d) Les av \(x\) når \(y=6\) på begge grafene.
 
     e) Forklar hvorfor den ene grafen er en rett linje og den andre er krum.
+
+
+
+!!! note "Fasit 3.1.6"
+
+    a) Figur 3.1.3.
+
+        b) Figur 3.1.4.
+
+        c) Ved \(x=2\): \(y=6\) på begge grafene.
+
+        d) Ved \(y=6\): \(x=2\) på begge grafene.
+
+        e) Proporsjonalitet har formen \(y=kx\), som gir en rett linje. Omvendt proporsjonalitet har formen \(y=k/x\), som gir en krum graf.
 
 !!! question "Oppgave 3.1.7 – Tekstoppgaver"
 
@@ -337,6 +413,14 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
     - Hvor lang tid tar turen ved 90 km/t?
     - Forklar hvorfor tiden blir mindre når farten øker.
 
+
+
+!!! note "Fasit 3.1.7"
+
+    **a) Saftblanding:** \(y=5x\). 3 dl konsentrat gir 15 dl ferdig saft. For 20 dl ferdig saft trengs 4 dl konsentrat.
+
+        **b) Kjøretur:** \(y=180/x\) timer. Ved 60 km/t tar turen 3 timer; ved 90 km/t tar den 2 timer. Når farten øker for en fast strekning, minker tiden tilsvarende.
+
 !!! question "Oppgave 3.1.8 – Finn feilen"
 
     En elev sier:
@@ -348,6 +432,16 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
     b) Bruk \(y=24/x\) til å vise hva som skjer når \(x\) går fra 2 til 4.
 
     c) Skriv en riktig forklaring med egne ord.
+
+
+
+!!! note "Fasit 3.1.8"
+
+    a) Omvendt proporsjonalitet betyr at produktet \(xy\) er konstant, ikke at forskjellen mellom tallene er konstant.
+
+        b) Når \(x=2\), er \(y=24/2=12\). Når \(x=4\), er \(y=24/4=6\). x dobles, og y halveres.
+
+        c) En riktig forklaring: «Når x dobles, halveres y, fordi produktet xy er konstant.»
 
 !!! question "Oppgave 3.1.9 – Er det proporsjonalitet?"
 
@@ -364,3 +458,19 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
     e) \(y=x^2\)
 
     f) Hvilke av uttrykkene viser proporsjonalitet eller omvendt proporsjonalitet?
+
+
+!!! note "Fasit 3.1.9"
+
+    a) Proporsjonal: \(y=5x\).
+
+        b) Verken proporsjonal eller omvendt proporsjonal.
+
+        c) Omvendt proporsjonal: \(y=30/x\).
+
+        d) Verken proporsjonal eller omvendt proporsjonal.
+
+        e) Verken proporsjonal eller omvendt proporsjonal.
+
+        f) a) viser proporsjonalitet; c) viser omvendt proporsjonalitet.
+
