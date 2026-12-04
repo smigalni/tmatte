@@ -1224,6 +1224,8 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
     har nøyaktig én reell løsning.
 
+    b) Undersøk også \\(-2x^2+bx+5=0\\). Finnes det en reell verdi av \\(b\\) som gir nøyaktig én reell løsning? Begrunn med diskriminanten.
+
 !!! question "Oppgave 3.11.4 – Bevis y-verdien til ekstremalpunktet"
 
     Gitt
@@ -1432,6 +1434,8 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 ??? note "Fasit – oppgave 3.11.3"
 
     Nøyaktig én reell løsning krever \\(D=0\\). Dermed \\(b^2-4\cdot2\cdot8=0\\), så \\(b^2=64\\) og \\(b=\pm8\\).
+
+    b) \\(D=b^2-4(-2)\cdot5=b^2+40\\). Dette er positivt for alle reelle \\(b\\), så likningen har alltid to reelle løsninger. Det finnes ingen reell verdi av \\(b\\) som gir nøyaktig én løsning.
 
 ??? note "Fasit – oppgave 3.11.4"
 
