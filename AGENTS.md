@@ -4,7 +4,7 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 
 ## Arbeidsflyt
 - Arbeid på den branchen brukeren har angitt. For T-matte skal du bruke branchen brukeren har angitt; bruk main bare når ingen annen branch er valgt.
-- Les denne filen og den felles standarden før endringer. Ikke be brukeren gjenta etablerte valg.
+- Les denne filen og den felles standarden i [MathPlatform: bokstruktur og fasit](https://github.com/smigalni/math-platform/blob/feature/visualization-system-standards/docs/standards/book-structure.md) før bokarbeid. Les også relevante felles standarder for pedagogikk, design og kvalitet. Ikke be brukeren gjenta etablerte valg.
 - Bevar eksisterende struktur, nummerering, navigasjon og innhold som ikke er del av oppgaven.
 - Kontroller at endringer er lagret på riktig branch, og oppgi hvilke tester og bygg som faktisk ble kjørt.
 - Ikke si at en side er ferdig bare fordi teksten er skrevet.
@@ -28,7 +28,7 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Alle koordinatsystemer skal ha tydelige pilspisser på aksene og etikettene x og y. Tallinjer skal vise retning med pilspisser og ha relevant variabelnavn.
 - Figurer skal ha korrekt skala, lesbare akseverdier, tydelige markeringer og matematisk riktig kurve/geometri. Ikke lever en skisse som mangler nødvendige akseetiketter eller retning.
 - Boka skal ha én integrert kapittelstruktur. Ikke lag separate elev- og lærerhefter.
-- Oppgaver og fasit skal stå i samme kapittelflyt: oppgaven i en tydelig oppgaveboks og fasiten i en tilhørende, skjult fasitboks rett etter oppgaven eller i en konsekvent fasitdel.
+- Hovedregelen er skjult fasitboks rett etter hver oppgave. Samlet fasit på egen side/etter et helt sett er bare tillatt for et bevisst blandet oppgavesett eller en kapittelprøve, og skal følge felles bokstrukturstandard. T-mattes dokumenterte unntak for blandede algebraoppgaver er beskrevet i MathPlatform.
 - Kapittelstrukturen skal følge R1-boka: en oversiktlig kapittelinngang med læringsmål og tydelig inndeling i delkapitler/temaer. Hvert delkapittel skal ha teori, regler, gjennomarbeidede eksempler, oppgaver og fasit der det er naturlig.
 - Trykk/PDF skal være lesbar og ha samme faglige innhold som nettversjonen. Kontroller sideskift, figurer og fasitvisning i utskrift.
 - Disse kravene skal kontrolleres automatisk der det er mulig, og deretter visuelt i nettvisning og utskrift. En grønn CI-kontroll erstatter ikke visuell kontroll.
@@ -61,7 +61,7 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Hvert kapittel skal ha sin egen mappe under `docs/t/`, for eksempel `docs/t/kapittel-1/`.
 - Hver kapittelmappe skal inneholde en `index.md` med kapitteltittel, læringsmål, kort introduksjon og lenker til delkapitlene.
 - Hvert delkapittel skal være en egen Markdown-fil med kapittelnummer i overskriften, for eksempel `delkapittel-1-1.md` med overskriften `1.1`.
-- Fasit, kapitteloppsummering, prøveforberedelse og andre egne ressurser skal ligge som separate sider når de er egne navigasjonspunkter.
+- Fasit, kapitteloppsummering, prøveforberedelse og andre egne ressurser skal ligge som separate sider når de er egne navigasjonspunkter. Fasitplassering skal følge den felles bokstrukturstandarden; en separat fasitside er ikke standard for vanlige delkapitteloppgaver.
 - Zensical-navigasjonen skal vise kapitteloversikten og alle delkapitlene som faktiske undersider i riktig rekkefølge. Ikke bruk ankerlenker eller flere menypunkter som peker til samme fil.
 - Ikke gå tilbake til én stor Markdown-fil per kapittel. Ikke opprett en monolittisk kapittelside som inneholder alle delkapitlene.
 - Ved flytting eller oppdeling skal eksisterende teori, eksempler, oppgaver, fasiter, figurer, oppgavenumre og ID-er bevares. Flytt innhold målrettet; ikke regenerer eller skriv om faginnhold som del av strukturarbeidet.
