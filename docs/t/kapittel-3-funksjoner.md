@@ -1228,7 +1228,7 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
     har nøyaktig én reell løsning.
 
-    b) Undersøk også \\(-2x^2+bx+5=0\\). Finnes det en reell verdi av \\(b\\) som gir nøyaktig én reell løsning? Begrunn med diskriminanten.
+    b) Undersøk også \(-2x^2+bx+5=0\). Finnes det en reell verdi av \(b\) som gir nøyaktig én reell løsning? Begrunn med diskriminanten.
 
 !!! question "Oppgave 3.11.4 – Bevis y-verdien til ekstremalpunktet"
 
@@ -1667,35 +1667,35 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
 ??? note "Fasit – oppgave 3.11.1"
 
-    a) \\(D_f=\mathbb R\\).
+    a) \(D_f=\mathbb R\).
 
-    b) \\(V_f=\langle-\infty,7]\\).
+    b) \(V_f=\langle-\infty,7]\).
 
-    c) Parabelen vender nedover og har toppunkt \\((2,7)\\), så ingen funksjonsverdi er større enn 7.
+    c) Parabelen vender nedover og har toppunkt \((2,7)\), så ingen funksjonsverdi er større enn 7.
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 3.11.2"
 
-    a) \\(f(x)=a(x-1)^2-4\\).
+    a) \(f(x)=a(x-1)^2-4\).
 
-    b) \\(4=4a-4\\), altså \\(a=2\\).
+    b) \(4=4a-4\), altså \(a=2\).
 
-    c) \\(f(x)=2(x-1)^2-4=2x^2-4x-2\\).
+    c) \(f(x)=2(x-1)^2-4=2x^2-4x-2\).
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 3.11.3"
 
-    Nøyaktig én reell løsning krever \\(D=0\\). Dermed \\(b^2-4\cdot2\cdot8=0\\), så \\(b^2=64\\) og \\(b=\pm8\\).
+    Nøyaktig én reell løsning krever \(D=0\). Dermed \(b^2-4\cdot2\cdot8=0\), så \(b^2=64\) og \(b=\pm8\).
 
-    b) \\(D=b^2-4(-2)\cdot5=b^2+40\\). Dette er positivt for alle reelle \\(b\\), så likningen har alltid to reelle løsninger. Det finnes ingen reell verdi av \\(b\\) som gir nøyaktig én løsning.
+    b) \(D=b^2-4(-2)\cdot5=b^2+40\). Dette er positivt for alle reelle \(b\), så likningen har alltid to reelle løsninger. Det finnes ingen reell verdi av \(b\) som gir nøyaktig én løsning.
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ??? note "Fasit – oppgave 3.11.4"
 
-    Ekstremalpunktets x-koordinat er \\(x_E=-\frac{b}{2a}\\). Sett inn:
+    Ekstremalpunktets x-koordinat er \(x_E=-\frac{b}{2a}\). Sett inn:
 
     \[
     y_E=a\left(-\frac{b}{2a}\right)^2+b\left(-\frac{b}{2a}\right)+c
@@ -1707,7 +1707,7 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
 ??? note "Fasit – oppgave 3.11.5"
 
-    Punktene gir \\(2-b+d=3\\) og \\(16-2b+d=10\\). Altså \(-b+d=1\\) og \(-2b+d=-6\\). Subtraksjon gir \(b=7\\), og deretter \(d=8\\).
+    Punktene gir \(2-b+d=3\) og \(16-2b+d=10\). Altså \(-b+d=1\) og \(-2b+d=-6\). Subtraksjon gir \(b=7\), og deretter \(d=8\).
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
