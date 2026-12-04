@@ -1,4 +1,4 @@
-<a id="delkapittel-3-10"></a>
+# 3.13 Blandede oppgaver – funksjoner
 
 # 3.13 Blandede oppgaver – funksjoner – funksjoner
 
