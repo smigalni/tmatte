@@ -138,4 +138,4 @@ En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
             print(n)
     ```
 
-    Programmet skriver ut 23, 24, 25, 26 og 27. Dermed er de hele tallene mellom \\(\\sqrt{500}\\) og \\(\\sqrt{800}\\) 23, 24, 25, 26 og 27.
+    Programmet skriver ut 23, 24, 25, 26, 27 og 28. Dermed er de hele tallene mellom \\(\\sqrt{500}\\) og \\(\\sqrt{800}\\) 23, 24, 25, 26 og 27.
