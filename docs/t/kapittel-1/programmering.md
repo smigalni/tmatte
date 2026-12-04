@@ -10,7 +10,7 @@ En while-løkke gjentar instruksjonene så lenge en betingelse er sann. Variabel
 
 !!! example "Eksempel 1.7.1 – Summer de første heltallene"
 
-    \`\`\`python
+    python
     n = 1
     sum_verdi = 0
 
@@ -19,9 +19,9 @@ En while-løkke gjentar instruksjonene så lenge en betingelse er sann. Variabel
         n = n + 1
 
     print(sum_verdi)
-    \`\`\`
+    
 
-    Programmet beregner \(1+2+3+4+5=15\). Variabelen \`sum_verdi\` lagrer summen så langt.
+    Programmet beregner \(1+2+3+4+5=15\). Variabelen sum_verdi lagrer summen så langt.
 
 ### for-løkke
 
@@ -29,10 +29,10 @@ En for-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
 
 !!! example "Eksempel 1.7.2 – Undersøk kvadrattall"
 
-    \`\`\`python
+    python
     for n in range(1, 6):
         print(n, n**2)
-    \`\`\`
+    
 
     Programmet skriver ut tallene 1 til 5 sammen med kvadratene deres. Dette kan brukes til å undersøke sammenhengen mellom et tall og kvadratet.
 
@@ -74,12 +74,12 @@ En for-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
 
     En mulig løsning:
 
-    \`\`\`python
+    python
     for n in range(1, 11):
         print(n, 2**n)
-    \`\`\`
+    
 
-    For del b kan en while-løkke starte med \`n = 1\` og øke eksponenten så lenge \`2**n <= 500\`. Verdiene for del a er 2, 4, 8, 16, 32, 64, 128, 256, 512 og 1024.
+    For del b kan en while-løkke starte med n = 1 og øke eksponenten så lenge 2**n <= 500. Verdiene for del a er 2, 4, 8, 16, 32, 64, 128, 256, 512 og 1024.
 
     **Svar:**
 
@@ -99,7 +99,7 @@ En for-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
 
     En mulig løsning:
 
-    \`\`\`python
+    python
     tall = 360
     faktor = 2
     faktorer = []
@@ -114,9 +114,9 @@ En for-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
         faktorer.append(tall)
 
     print(faktorer)
-    \`\`\`
+    
 
-    Utskriften blir \`[2, 2, 2, 3, 3, 5]\), altså \(360=2^3\cdot3^2\cdot5\). Hvis det gjenstår en faktor større enn 1 etter prøving opp til kvadratroten, må den være prim.
+    Utskriften blir [2, 2, 2, 3, 3, 5]\), altså \(360=2^3\cdot3^2\cdot5\). Hvis det gjenstår en faktor større enn 1 etter prøving opp til kvadratroten, må den være prim.
 
     **Svar:**
 
@@ -160,11 +160,11 @@ En for-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
 
     En mulig løsning:
 
-    \`\`\`python
+    python
     for n in range(1, 101):
         if 500 < n**2 < 800:
             print(n)
-    \`\`\`
+    
 
     Programmet skriver ut 23, 24, 25, 26, 27 og 28. Dette er de hele tallene mellom \(\sqrt{500}\) og \(\sqrt{800}\).
 
