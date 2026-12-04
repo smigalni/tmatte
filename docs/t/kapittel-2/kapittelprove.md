@@ -39,9 +39,11 @@ Vis mellomregning. Oppgi betingelser for algebraiske brøker, og kontroller løs
 
 !!! question "Oppgave 2.8.3 – Algebraiske brøker"
     Forenkle
+
     \[
     \frac{x^2-4x}{x^2-16}
     \]
+
     og oppgi alle verdier som ikke er tillatt i det opprinnelige uttrykket.
 
 ??? note "Fasit – oppgave 2.8.3"
