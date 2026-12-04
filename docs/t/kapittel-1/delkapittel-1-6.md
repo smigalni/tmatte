@@ -38,9 +38,17 @@ Når vi nummererer leddene med \(n=1,2,3,\ldots\), kan vi ofte finne et uttrykk 
 
 ### Figurtall
 
-Figurtall er tall som kan illustreres med geometriske mønstre. Når figuren vokser fra trinn til trinn, kan vi undersøke hvor mange elementer den inneholder.
+Figurtall er tall som kan illustreres med geometriske mønstre. Når figuren vokser fra trinn til trinn, teller vi elementene og beskriver mønsteret med ord og en formel. Figuren er en del av forklaringen – ikke bare pynt.
 
 Trekanttallene er
+
+<figure>
+  <svg viewBox="0 0 420 150" role="img" aria-label="Tre trekanttallfigurer: trinn 1 har én prikk, trinn 2 har tre prikker i to rader, trinn 3 har seks prikker i tre rader.">
+    <g fill="#2563a6"><circle cx="45" cy="65" r="6"/><circle cx="155" cy="45" r="6"/><circle cx="140" cy="70" r="6"/><circle cx="170" cy="70" r="6"/><circle cx="265" cy="25" r="6"/><circle cx="250" cy="50" r="6"/><circle cx="280" cy="50" r="6"/><circle cx="235" cy="75" r="6"/><circle cx="265" cy="75" r="6"/><circle cx="295" cy="75" r="6"/></g>
+    <g font-family="Arial,sans-serif" font-size="14" fill="currentColor" text-anchor="middle"><text x="45" y="110">Trinn 1</text><text x="155" y="110">Trinn 2</text><text x="265" y="110">Trinn 3</text></g>
+  </svg>
+  <figcaption>Figur 1.6.1. Trekanttall bygges opp med én ny rad med én prikk mer enn forrige rad.</figcaption>
+</figure>
 
 \[
 1,3,6,10,15,21,\ldots
@@ -59,6 +67,14 @@ T_n=\frac{n(n+1)}2.
 \]
 
 Kvadrattallene er
+
+<figure>
+  <svg viewBox="0 0 420 150" role="img" aria-label="Kvadrattallfigurer: ett prikk, et kvadrat med to rader og to kolonner, og et kvadrat med tre rader og tre kolonner.">
+    <g fill="#16836b"><circle cx="45" cy="55" r="6"/><circle cx="145" cy="35" r="6"/><circle cx="165" cy="35" r="6"/><circle cx="145" cy="55" r="6"/><circle cx="165" cy="55" r="6"/><circle cx="255" cy="25" r="6"/><circle cx="275" cy="25" r="6"/><circle cx="295" cy="25" r="6"/><circle cx="255" cy="45" r="6"/><circle cx="275" cy="45" r="6"/><circle cx="295" cy="45" r="6"/><circle cx="255" cy="65" r="6"/><circle cx="275" cy="65" r="6"/><circle cx="295" cy="65" r="6"/></g>
+    <g font-family="Arial,sans-serif" font-size="14" fill="currentColor" text-anchor="middle"><text x="45" y="110">Trinn 1</text><text x="155" y="110">Trinn 2</text><text x="275" y="110">Trinn 3</text></g>
+  </svg>
+  <figcaption>Figur 1.6.2. Kvadrattall nummer n har n rader med n prikker, altså n² prikker.</figcaption>
+</figure>
 
 \[
 1,4,9,16,25,36,\ldots
@@ -102,6 +118,8 @@ K_n=n^2.
 
 !!! question "Oppgave 1.6.2 – Figurtall"
 
+    Bruk figur 1.6.1 og 1.6.2. Tegn også neste trinn for hvert mønster.
+
     a) Skriv de fem første trekanttallene.
 
     b) Finn trekanttall nummer 12.
@@ -111,6 +129,14 @@ K_n=n^2.
     d) Forklar hvorfor trekanttall nummer \(n\) kan skrives som \(\frac{n(n+1)}2\).
 
 !!! question "Oppgave 1.6.3 – Et sammensatt figurtall"
+
+    <figure>
+      <svg viewBox="0 0 300 150" role="img" aria-label="Sammensatt figurtall med et kvadrat av fire prikker og en trekant med tre prikker ved siden av.">
+        <g fill="#2563a6"><circle cx="35" cy="35" r="6"/><circle cx="55" cy="35" r="6"/><circle cx="35" cy="55" r="6"/><circle cx="55" cy="55" r="6"/><circle cx="115" cy="35" r="6"/><circle cx="135" cy="35" r="6"/><circle cx="125" cy="55" r="6"/></g>
+        <g font-family="Arial,sans-serif" font-size="13" fill="currentColor"><text x="20" y="95">Kvadrat</text><text x="105" y="95">Trekant</text></g>
+      </svg>
+      <figcaption>Figur 1.6.3. Delene i det sammensatte mønsteret telles hver for seg og legges sammen.</figcaption>
+    </figure>
 
     Et mønster består av et kvadrat med \(n\) rader og \(n\) kolonner, og en trekant med \(n-1\) rader plassert ved siden av.
 
