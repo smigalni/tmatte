@@ -33,7 +33,7 @@ Du kan bare samle ledd som har samme bokstavdel og samme eksponent.
 
     Men \(3x+2x^2\) kan ikke samles til ett ledd, fordi \(x\) og \(x^2\) er ulike typer ledd.
 
-!!! example "Eksempel 1 – Forenkle et uttrykk"
+!!! example "Eksempel 2.1.1 – Forenkle et uttrykk"
 
     Forenkle
 
@@ -63,7 +63,7 @@ Du kan bare samle ledd som har samme bokstavdel og samme eksponent.
 
 Når et minustegn står foran en parentes, skifter alle leddene i parentesen fortegn når parentesen fjernes.
 
-!!! example "Eksempel 2 – Minus foran parentes"
+!!! example "Eksempel 2.1.2 – Minus foran parentes"
 
     Forenkle
 
@@ -83,7 +83,7 @@ Når et minustegn står foran en parentes, skifter alle leddene i parentesen for
     \underline{\underline{3x+4}}
     \]
 
-!!! question "Oppgave 1 – Samle ledd"
+!!! question "Oppgave 2.1.1 – Samle ledd"
 
     Forenkle uttrykkene så langt som mulig.
 
@@ -111,7 +111,7 @@ For å gange et tall eller et uttrykk inn i en parentes må hvert ledd i parente
     a(b-c)=ab-ac
     \]
 
-!!! example "Eksempel 3 – Gange inn i parentes"
+!!! example "Eksempel 2.2.1 – Gange inn i parentes"
 
     Regn ut og forenkle
 
@@ -141,7 +141,7 @@ For å gange et tall eller et uttrykk inn i en parentes må hvert ledd i parente
     \underline{\underline{8x-7}}
     \]
 
-!!! question "Oppgave 2 – Parentesregning"
+!!! question "Oppgave 2.2.1 – Parentesregning"
 
     Regn ut og forenkle.
 
@@ -192,7 +192,7 @@ Se på \((x+3)^2\). Det betyr \((x+3)(x+3)\), ikke bare at hvert ledd opphøyes 
 
 Midterleddet kommer fra de to produktene \(3x\) og \(3x\).
 
-!!! example "Eksempel 4 – Bruk første kvadratsetning"
+!!! example "Eksempel 2.3.1 – Bruk første kvadratsetning"
 
     Utvid \((2x+5)^2\).
 
@@ -220,7 +220,7 @@ Midterleddet kommer fra de to produktene \(3x\) og \(3x\).
     \underline{\underline{4x^2+20x+25}}
     \]
 
-!!! example "Eksempel 5 – Bruk konjugatsetningen"
+!!! example "Eksempel 2.3.2 – Bruk konjugatsetningen"
 
     Regn ut
 
@@ -240,7 +240,7 @@ Midterleddet kommer fra de to produktene \(3x\) og \(3x\).
     \underline{\underline{9x^2-16}}
     \]
 
-!!! question "Oppgave 3 – Kvadratsetningene"
+!!! question "Oppgave 2.3.1 – Kvadratsetningene"
 
     Regn ut og forenkle.
 
@@ -266,7 +266,7 @@ For eksempel kan \(6x+12\) skrives som \(6(x+2)\). Begge uttrykkene har samme ve
 
 Se først etter en faktor som alle leddene har til felles.
 
-!!! example "Eksempel 6 – Trekk ut felles faktor"
+!!! example "Eksempel 2.4.1 – Trekk ut felles faktor"
 
     Faktoriser
 
@@ -304,7 +304,7 @@ x^2-2ax+a^2=(x-a)^2
 x^2-a^2=(x+a)(x-a)
 \]
 
-!!! example "Eksempel 7 – Faktoriser en differanse av kvadrater"
+!!! example "Eksempel 2.4.2 – Faktoriser en differanse av kvadrater"
 
     Faktoriser
 
@@ -336,7 +336,7 @@ x^2-a^2=(x+a)(x-a)
 2. Se etter en kvadratsetning.
 3. Kontroller ved å gange faktorene sammen igjen.
 
-!!! question "Oppgave 4 – Faktoriser"
+!!! question "Oppgave 2.4.1 – Faktoriser"
 
     Faktoriser så langt som mulig.
 
@@ -369,7 +369,7 @@ En algebraisk brøk fungerer som en vanlig brøk, men teller og nevner kan inneh
 
 Du kan forkorte når teller og nevner har en felles faktor. Du kan ikke forkorte deler av en sum.
 
-!!! example "Eksempel 8 – Forkort en algebraisk brøk"
+!!! example "Eksempel 2.5.1 – Forkort en algebraisk brøk"
 
     Forkort
 
@@ -397,7 +397,7 @@ Du kan forkorte når teller og nevner har en felles faktor. Du kan ikke forkorte
 
     Betingelsen \(x\ne0\) må stå igjen fordi den opprinnelige brøken ikke er definert for \(x=0\).
 
-!!! example "Eksempel 9 – Faktoriser før du forkorter"
+!!! example "Eksempel 2.5.2 – Faktoriser før du forkorter"
 
     Forenkle
 
@@ -425,7 +425,7 @@ Du kan forkorte når teller og nevner har en felles faktor. Du kan ikke forkorte
 
     Selv om uttrykket blir \(x+3\), er den opprinnelige brøken fortsatt ikke definert når \(x=3\).
 
-!!! question "Oppgave 5 – Algebraiske brøker"
+!!! question "Oppgave 2.5.1 – Algebraiske brøker"
 
     Forenkle så langt som mulig. Oppgi hvilke verdier av \(x\) som ikke er tillatt.
 
@@ -458,7 +458,7 @@ For å løse en likning kan du gjøre samme regneoperasjon på begge sider. Når
     A=0 \quad\text{eller}\quad B=0.
     \]
 
-!!! example "Eksempel 10 – Løs en likning ved faktorisering"
+!!! example "Eksempel 2.6.1 – Løs en likning ved faktorisering"
 
     Løs
 
@@ -498,7 +498,7 @@ For å løse en likning kan du gjøre samme regneoperasjon på begge sider. Når
     \underline{\underline{x=2\ \text{eller}\ x=3}}
     \]
 
-!!! question "Oppgave 6 – Likninger"
+!!! question "Oppgave 2.6.1 – Likninger"
 
     Løs likningene. Vis framgangsmåten.
 
@@ -516,7 +516,7 @@ For å løse en likning kan du gjøre samme regneoperasjon på begge sider. Når
 
 Her får du oppgaver der du selv må velge hvilken regel eller metode som passer best.
 
-!!! question "Oppgave 7 – Velg riktig metode"
+!!! question "Oppgave 2.7.1 – Velg riktig metode"
 
     a) Forenkle \(2(x+3)+4x-5\).
 
@@ -530,7 +530,7 @@ Her får du oppgaver der du selv må velge hvilken regel eller metode som passer
 
     f) Løs \(x^2-9x+20=0\).
 
-!!! question "Oppgave 8 – Finn feilen"
+!!! question "Oppgave 2.7.2 – Finn feilen"
 
     En elev skriver:
 
@@ -544,7 +544,7 @@ Her får du oppgaver der du selv må velge hvilken regel eller metode som passer
 
     c) Vis hvordan du kan kontrollere svaret ved å gange parentesene sammen.
 
-!!! question "Oppgave 9 – Utfordring"
+!!! question "Oppgave 2.7.3 – Utfordring"
 
     Forenkle uttrykket så langt som mulig:
 
@@ -562,7 +562,7 @@ Her får du oppgaver der du selv må velge hvilken regel eller metode som passer
 
 Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. På oppgaver der det står «forklar», kan andre formuleringer også være riktige dersom forklaringen er matematisk korrekt.
 
-??? note "Fasit – oppgave 1"
+??? note "Fasit – oppgave 2.1.1"
 
     a) \(9x-4\)
 
@@ -574,7 +574,9 @@ Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. P�
 
     e) \(a+7b\)
 
-??? note "Fasit – oppgave 2"
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
+??? note "Fasit – oppgave 2.2.1"
 
     a) \(4x+12\)
 
@@ -586,7 +588,9 @@ Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. P�
 
     e) \(2x-10\)
 
-??? note "Fasit – oppgave 3"
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
+??? note "Fasit – oppgave 2.3.1"
 
     a) \(x^2+8x+16\)
 
@@ -600,7 +604,9 @@ Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. P�
 
     f) \(25a^2-4\)
 
-??? note "Fasit – oppgave 4"
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
+??? note "Fasit – oppgave 2.4.1"
 
     a) \(6(x+3)\)
 
@@ -616,7 +622,9 @@ Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. P�
 
     g) \(3x(x+4)\)
 
-??? note "Fasit – oppgave 5"
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
+??? note "Fasit – oppgave 2.5.1"
 
     a) \(\dfrac{2}{3}\), \(x\ne0\)
 
@@ -628,7 +636,9 @@ Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. P�
 
     e) Teller og nevner har ingen felles faktor som kan forkortes generelt. Uttrykket er dessuten ikke definert for \(x=0\).
 
-??? note "Fasit – oppgave 6"
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
+??? note "Fasit – oppgave 2.6.1"
 
     a) \(x=5\)
 
@@ -640,7 +650,9 @@ Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. P�
 
     e) \(x=-4\) eller \(x=2\)
 
-??? note "Fasit – oppgave 7"
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
+??? note "Fasit – oppgave 2.7.1"
 
     a) \(6x+1\)
 
@@ -654,7 +666,9 @@ Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. P�
 
     f) \(x=4\) eller \(x=5\)
 
-??? note "Fasit – oppgave 8"
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
+??? note "Fasit – oppgave 2.7.2"
 
     a) Eleven har glemt midterleddet \(2\cdot x\cdot4=8x\).
 
@@ -662,13 +676,17 @@ Prøv oppgavene først. Åpne fasiten når du har gjort et ordentlig forsøk. P�
 
     c) \((x+4)(x+4)=x^2+4x+4x+16=x^2+8x+16\).
 
-??? note "Fasit – oppgave 9"
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
+
+??? note "Fasit – oppgave 2.7.3"
 
     a) \(x^2-4=(x-2)(x+2)\) og \(x^2+4x+4=(x+2)^2\).
 
     b) \(\dfrac{x-2}{x+2}\).
 
     c) \(x\ne-2\), fordi nevneren i det opprinnelige uttrykket blir null når \(x=-2\).
+
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
 ---
 
