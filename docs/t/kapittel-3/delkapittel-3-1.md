@@ -56,6 +56,8 @@ En verditabell viser noen valgte \(x\)-verdier og de tilhørende funksjonsverdie
 
     __Svar:__ Tabellen viser at funksjonsverdien øker med 2 når \(x\) øker med 1.
 
+## Oppgaver
+
 !!! question "Oppgave 3.1.1 – Finn funksjonsverdien"
 
     Figuren viser grafen til funksjonen \(f(x)=3x-2\). Bruk både grafen og funksjonsuttrykket.
@@ -85,7 +87,7 @@ En verditabell viser noen valgte \(x\)-verdier og de tilhørende funksjonsverdie
 
 
 
-!!! note "Fasit 3.1.1"
+??? note "Fasit – oppgave 3.1.1"
 
     a) \(f(0)=3\cdot0-2=-2\).
 
@@ -270,7 +272,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
 
 
-!!! note "Fasit 3.1.2"
+??? note "Fasit – oppgave 3.1.2"
 
     a) \(f(2)=-3\).
 
@@ -298,7 +300,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
 
 
-!!! note "Fasit 3.1.3"
+??? note "Fasit – oppgave 3.1.3"
 
     a) \(y\) dobles. b) \(y\) halveres. c) \(y\) halveres. d) \(y\) dobles. e) \(y\) blir en firedel.
 
@@ -318,7 +320,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
 
 
-!!! note "Fasit 3.1.4"
+??? note "Fasit – oppgave 3.1.4"
 
     a) \(k=20/4=5\), altså \(y=5x\).
 
@@ -354,7 +356,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
 
 
-!!! note "Fasit 3.1.5"
+??? note "Fasit – oppgave 3.1.5"
 
     a) Tabell A viser proporsjonalitet.
 
@@ -382,7 +384,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
 
 
-!!! note "Fasit 3.1.6"
+??? note "Fasit – oppgave 3.1.6"
 
     a) Figur 3.1.3.
 
@@ -415,7 +417,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
 
 
-!!! note "Fasit 3.1.7"
+??? note "Fasit – oppgave 3.1.7"
 
     **a) Saftblanding:** \(y=5x\). 3 dl konsentrat gir 15 dl ferdig saft. For 20 dl ferdig saft trengs 4 dl konsentrat.
 
@@ -435,7 +437,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
 
 
 
-!!! note "Fasit 3.1.8"
+??? note "Fasit – oppgave 3.1.8"
 
     a) Omvendt proporsjonalitet betyr at produktet \(xy\) er konstant, ikke at forskjellen mellom tallene er konstant.
 
@@ -460,7 +462,7 @@ Tallet \(k\) kalles også her en konstant. Men nå er det produktet \(xy\), ikke
     f) Hvilke av uttrykkene viser proporsjonalitet eller omvendt proporsjonalitet?
 
 
-!!! note "Fasit 3.1.9"
+??? note "Fasit – oppgave 3.1.9"
 
     a) Proporsjonal: \(y=5x\).
 
