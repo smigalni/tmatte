@@ -1,95 +1,141 @@
-<a id="delkapittel-1-7"></a>
+<a id="programmering"></a>
 
 ## Programmering
 
-Programmering brukes her som et matematisk verktøy for å undersøke problemstillinger fra hele kapittel 1: tallmengder, regning med fortegn og potenser, kvadratrøtter, primtallsfaktorisering og tallmønstre. Vi bruker løkker når en beregning skal gjentas eller når vi vil undersøke mange tilfeller.
+Programmering brukes som et matematisk verktøy for å undersøke problemstillinger fra hele kapittel 1: tallmengder, regning med fortegn og potenser, kvadratrøtter, primtallsfaktorisering og tallmønstre. Målet er å bruke kode til å beregne, utforske og kontrollere matematiske resultater.
 
 ### while-løkke
 
-En \(while\)-løkke gjentar instruksjonene så lenge en betingelse er sann. Variabelen må endres slik at løkken etter hvert kan stoppe.
+En \\(while\\)-løkke gjentar instruksjonene så lenge en betingelse er sann. Variabelen må endres slik at løkken etter hvert kan stoppe.
 
-!!! example "Eksempel 1.7.1 – Skriv ut partall"
-
-    Programmet skriver ut partall fra 2 til og med 10.
+!!! example "Eksempel 1.7.1 – Summer de første heltallene"
 
     ```python
-    tall = 2
+    n = 1
+    sum = 0
 
-    while tall <= 10:
-        print(tall)
-        tall = tall + 2
+    while n <= 5:
+        sum = sum + n
+        n = n + 1
+
+    print(sum)
     ```
 
-    Variabelen \(tall\) øker med 2 for hver runde. Når den blir 12, er betingelsen usann, og løkken stopper.
+    Programmet beregner \\(1+2+3+4+5=15\\). Variabelen `sum` lagrer summen så langt.
 
 ### for-løkke
 
-En \(for\)-løkke brukes når vi vet hvor mange ganger vi vil gjenta noe, eller når vi går gjennom en bestemt rekke verdier.
+En \\(for\\)-løkke brukes når vi vet hvilke verdier vi skal gå gjennom.
 
-!!! example "Eksempel 1.7.2 – Samme utskrift med for-løkke"
-
-    ```python
-    for tall in range(2, 11, 2):
-        print(tall)
-    ```
-
-    I \(range(2,11,2)\) er startverdien 2, stoppverdien 11 (som ikke tas med), og steglengden 2.
-
-!!! question "Oppgave 1.7.1 – Følg løkka og summer tall"
-
-    Se på programmet:
+!!! example "Eksempel 1.7.2 – Undersøk kvadrattall"
 
     ```python
-    tall = 3
-
-    while tall < 15:
-        print(tall)
-        tall = tall + 4
+    for n in range(1, 6):
+        print(n, n**2)
     ```
 
-    a) Hvilke tall blir skrevet ut?
+    Programmet skriver ut tallene 1 til 5 sammen med kvadratene deres. Dette kan brukes til å undersøke sammenhengen mellom et tall og kvadratet.
 
-    b) Hvor mange ganger kjører løkka?
+## Oppgaver
 
-    c) Hva er verdien til \(tall\) når løkka stopper?
+!!! question "Oppgave 1.7.1 – Summer en tallrekke"
 
-!!! question "Oppgave 1.7.2 – Undersøk potensregler med kode"
+    Skriv et program som beregner summen \\(1+2+3+\\cdots+100\\).
 
-    a) Skriv en \(while\)-løkke som skriver ut oddetallene fra 1 til og med 19.
+    a) Bruk en \\(for\\)-løkke.
+    b) Skriv programmet på nytt med en \\(while\\)-løkke.
+    c) Kontroller svaret ved å bruke formelen for summen av de første positive heltallene.
 
-    b) Skriv det samme programmet med en \(for\)-løkke og \(range\).
+??? note "Fasit – oppgave 1.7.1"
 
-!!! question "Oppgave 1.7.3 – Primtallsfaktorisering med kode"
+    Begge programmene skal gi 5050. Kontroll:
+    \\[
+    \\frac{100\\cdot101}{2}=5050.
+    \\]
 
-    Lag et program som bruker en løkke til å beregne summen
+!!! question "Oppgave 1.7.2 – Undersøk potenser"
 
-    \[
-    1+2+3+\cdots+20.
-    \]
+    Skriv et program som skriver ut \\(2^1,2^2,\\ldots,2^{10}\\).
 
-    a) Skriv programmet med en \(for\)-løkke.
+    a) Skriv ut både eksponenten og potensverdien.
+    b) Endre programmet slik at det stopper når potensverdien blir større enn 500.
+    c) Forklar hvordan du kan kontrollere at programmet følger potensregelen \\(2^m\\cdot2^n=2^{m+n}\\).
 
-    b) Hva blir summen?
+??? note "Fasit – oppgave 1.7.2"
 
-    c) Forklar hva som skjer med sum-variabelen for hver runde.
+    En mulig løsning:
 
+    ```python
+    for n in range(1, 11):
+        print(n, 2**n)
+    ```
+
+    For del b kan en `while`-løkke starte med `n = 1` og øke eksponenten så lenge `2**n <= 500`. Verdiene for del a er 2, 4, 8, 16, 32, 64, 128, 256, 512 og 1024.
+
+!!! question "Oppgave 1.7.3 – Primtallsfaktorisering"
+
+    Skriv et program som finner primtallsfaktorene til et positivt heltall.
+
+    a) Test programmet på 360.
+    b) Skriv faktorene som en liste.
+    c) Forklar hvorfor du kan stoppe når prøvedivisoren er større enn kvadratroten av tallet som står igjen.
+
+??? note "Fasit – oppgave 1.7.3"
+
+    En mulig løsning:
+
+    ```python
+    tall = 360
+    faktor = 2
+    faktorer = []
+
+    while faktor * faktor <= tall:
+        while tall % faktor == 0:
+            faktorer.append(faktor)
+            tall = tall // faktor
+        faktor = faktor + 1
+
+    if tall > 1:
+        faktorer.append(tall)
+
+    print(faktorer)
+    ```
+
+    Utskriften blir `[2, 2, 2, 3, 3, 5]`, altså \\(360=2^3\\cdot3^2\\cdot5\\). Hvis det gjenstår en faktor større enn 1 etter prøving opp til kvadratroten, må den være prim.
 
 !!! question "Oppgave 1.7.4 – Tallfølge og figurtall"
 
     En tallfølge starter med 4 og øker med 3 for hvert ledd.
 
     a) Skriv et program som lager de 20 første leddene.
-
     b) La programmet summere leddene.
+    c) Sammenlign programresultatet med formelen for en aritmetisk følge.
+    d) Forklar hvordan samme framgangsmåte kan brukes til å undersøke antall elementer i et figurtall.
 
-    c) Sammenlign programresultatet med formelen for en aritmetisk følge. Forklar hvordan du kan bruke samme idé til å undersøke en figurformel.
+??? note "Fasit – oppgave 1.7.4"
+
+    Ledd nummer \\(n\\) er \\(a_n=4+3(n-1)=3n+1\\). De 20 leddene summerer til
+    \\[
+    S_{20}=\\frac{20}{2}(4+61)=650.
+    \\]
+    Programmet skal derfor skrive ut summen 650.
 
 !!! question "Oppgave 1.7.5 – Kvadratrøtter og kontroll"
 
-    Skriv et program som finner alle heltall (n) fra 1 til 100 der (n^2) ligger mellom 500 og 800.
+    Skriv et program som finner alle heltall \\(n\\) fra 1 til 100 der \\(500<n^2<800\\).
 
     a) Skriv programmet.
+    b) Bruk resultatet til å avgrense hvilke heltall som ligger mellom \\(\\sqrt{500}\\) og \\(\\sqrt{800}\\).
+    c) Forklar hvorfor programmet kan kontrollere en påstand, men ikke er en erstatning for en matematisk begrunnelse.
 
-    b) Bruk resultatet til å avgrense hvilke heltall som ligger mellom (\sqrt{500}) og (\sqrt{800}).
+??? note "Fasit – oppgave 1.7.5"
 
-    c) Forklar hvordan programmet kontrollerer en matematisk påstand, men ikke erstatter begrunnelsen.
+    En mulig løsning:
+
+    ```python
+    for n in range(1, 101):
+        if 500 < n**2 < 800:
+            print(n)
+    ```
+
+    Programmet skriver ut 23, 24, 25, 26 og 27. Dermed er de hele tallene mellom \\(\\sqrt{500}\\) og \\(\\sqrt{800}\\) 23, 24, 25, 26 og 27.
