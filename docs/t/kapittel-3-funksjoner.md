@@ -1667,6 +1667,20 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
+
+??? note "Fasit – oppgave 3.10.4"
+
+    a) \(O(10)=100\).
+
+    b) \(x=20-5\sqrt6\) og \(x=20+5\sqrt6\), omtrent 7,75 og 32,25.
+
+    c) \(20-5\sqrt6<x<20+5\sqrt6\).
+
+    d) Toppunkt ved \(x=20\), overskudd 300.
+
+    e) Produksjonsmengden kan ikke være negativ.
+
+    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 ??? note "Fasit – oppgave 3.11.1"
 
     a) \(D_f=\mathbb R\).
@@ -1713,19 +1727,6 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
     __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
 
-??? note "Fasit – oppgave 3.10.4"
-
-    a) \(O(10)=100\).
-
-    b) \(x=20-5\sqrt6\) og \(x=20+5\sqrt6\), omtrent 7,75 og 32,25.
-
-    c) \(20-5\sqrt6<x<20+5\sqrt6\).
-
-    d) Toppunkt ved \(x=20\), overskudd 300.
-
-    e) Produksjonsmengden kan ikke være negativ.
-
-    __Svar:__ \(\underline{\underline{\text{Svarene står i punktene over}}}\)
     
 ---
 
