@@ -19,23 +19,23 @@ Tall kan deles inn i ulike mengder. Hvilken tallmengde et tall tilhører, fortel
 
 !!! important "De viktigste tallmengdene"
 
-    **Naturlige tall**: \\(\\mathbb N=\\{1,2,3,\\ldots\\}\\). I denne boka bruker vi \\(\\mathbb N\\) om naturlige tall uten null.
+    **Naturlige tall**: \(\mathbb N=\{1,2,3,\ldots\}\). I denne boka bruker vi \(\mathbb N\) om naturlige tall uten null.
 
-    **Naturlige tall med null**: \\(\\mathbb N_0=\\{0,1,2,3,\\ldots\\}\\). Indeksen 0 viser at null er med.
+    **Naturlige tall med null**: \(\mathbb N_0=\{0,1,2,3,\ldots\}\). Indeksen 0 viser at null er med.
 
-    **Heltall**: \\(\\mathbb Z=\\{\\ldots,-2,-1,0,1,2,\\ldots\\}\\). Symbolet \\(\\mathbb Z\\) kommer fra det tyske ordet *Zahlen*, som betyr tall.
+    **Heltall**: \(\mathbb Z=\{\ldots,-2,-1,0,1,2,\ldots\}\). Symbolet \(\mathbb Z\) kommer fra det tyske ordet *Zahlen*, som betyr tall.
 
-    **Rasjonale tall**: \\(\\mathbb Q\\) er tall som kan skrives som en brøk \\(\\frac ab\\), der \\(a,b\\in\\mathbb Z\\) og \\(b\\ne0\\). Symbolet \\(\\mathbb Q\\) viser til kvotient, altså en brøk.
+    **Rasjonale tall**: \(\mathbb Q\) er tall som kan skrives som en brøk \(\frac ab\), der \(a,b\in\mathbb Z\) og \(b\ne0\). Symbolet \(\mathbb Q\) viser til kvotient, altså en brøk.
 
-    **Reelle tall**: \\(\\mathbb R\\) er alle tallene på tallinja. Her finner vi både rasjonale og irrasjonale tall. \\(\\mathbb R\\) står for reelle tall.
+    **Reelle tall**: \(\mathbb R\) er alle tallene på tallinja. Her finner vi både rasjonale og irrasjonale tall. \(\mathbb R\) står for reelle tall.
 
-    Symbolet \\(\\in\\) betyr «er et element i», mens \\(\\subset\\) betyr «er en delmengde av». For eksempel betyr \\(3\\in\\mathbb N\\) at 3 er et naturlig tall.
+    Symbolet \(\in\) betyr «er et element i», mens \(\subset\) betyr «er en delmengde av». For eksempel betyr \(3\in\mathbb N\) at 3 er et naturlig tall.
 
     Mengdene ligger inni hverandre. Det betyr at alle naturlige tall også er heltall, alle heltall er rasjonale tall, og alle rasjonale tall er reelle tall:
 
-    \\[
-    \\mathbb N\\subset\\mathbb Z\\subset\\mathbb Q\\subset\\mathbb R
-    \\]
+    \[
+    \mathbb N\subset\mathbb Z\subset\mathbb Q\subset\mathbb R
+    \]
 
     Figuren viser mengdene som sirkler inni hverandre. Et tall som ligger i den innerste sirkelen, ligger dermed også i alle de større mengdene.
 
@@ -61,7 +61,7 @@ Tall kan deles inn i ulike mengder. Hvilken tallmengde et tall tilhører, fortel
       <figcaption>Figur 1.1 – Tallmengdene. Hver sirkel ligger inni mengden den er en del av.</figcaption>
     </figure>
 
-    Null er ikke med i \\(\\mathbb N\\), men er med i \\(\\mathbb N_0\\) og \\(\\mathbb Z\\). Derfor gjelder \\(\\mathbb N_0\\subset\\mathbb Z\\) også.
+    Null er ikke med i \(\mathbb N\), men er med i \(\mathbb N_0\) og \(\mathbb Z\). Derfor gjelder \(\mathbb N_0\subset\mathbb Z\) også.
 Et tall kan tilhøre flere mengder samtidig. For eksempel er \(5\) både et naturlig tall, et heltall, et rasjonalt tall og et reelt tall.
 
 Tallet \(-3\) er et heltall, men ikke et naturlig tall. Det kan også skrives som \(-\frac31\), og er derfor rasjonalt.
@@ -98,7 +98,7 @@ Tallet \(\sqrt2\) er reelt, men ikke rasjonalt. Det kan ikke skrives nøyaktig s
 
 !!! question "Oppgave 1.1.1 – Plasser tallene"
 
-    Velg den minste tallmengden som inneholder tallet. Bruk \(\mathbb N,\mathbb Z,\mathbb Q\) eller \(\mathbb R\).
+    Velg den minste tallmengden som inneholder tallet. Bruk \(\mathbb N,\mathbb N_0,\mathbb Z,\mathbb Q\) eller \(\mathbb R\).
 
     a) \(12\)
 
@@ -746,7 +746,7 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     d) \(\mathbb R\)
 
-    e) \(\mathbb N\)
+    e) \(\mathbb N_0\)
 
     f) \(\mathbb Z\)
 
