@@ -3,7 +3,7 @@
 Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primtallsfaktorisering og tallmønstre. Velg selv framgangsmåte, og forklar valgene dine.
 
 !!! question "Oppgave 1.8.1 – Tallmengder og intervaller"
-    La \((A=\{-3,0,\frac12,\sqrt9,\sqrt5,4\}\)\).
+    La \((A=\{-3,0,\frac12,\sqrt9,\\sqrt5,4\}\)\).
 
     a) Hvilke tall i mengden er heltall?
 
@@ -23,9 +23,9 @@ Oppgavene kombinerer tallmengder, intervaller, regning, potenser, røtter, primt
 
     a) \((-3,0,\sqrt9,4)\).
 
-    b) Alle unntatt \((sqrt5)\).
+    b) Alle unntatt \((\sqrt5)\).
 
-    c) \((\{\frac12,\sqrt5\})\).
+    c) \((\{\frac12,\\sqrt5\})\).
 
     d) \(( \langle-2,4] )\).
 
