@@ -2,6 +2,8 @@
 
 Vis metode og mellomregning. Bruk graf, tabell og algebra der det passer. Når du bruker en modell, må du tolke svaret i situasjonen.
 
+## Oppgaver
+
 !!! question "Oppgave 3.13.1 – Førstegradsfunksjon"
     En funksjon går gjennom punktene ((0,-2)) og ((3,7)).
 
