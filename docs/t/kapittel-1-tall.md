@@ -827,6 +827,34 @@ Prøv oppgavene først. Bruk fasiten til å kontrollere svarene etterpå. På op
 
     d) \(\frac{3\cdot8^2-8}{2}=92\).
 
+!!! question "Oppgave 1.7.4 – Les Python-kode for nullpunkter"
+
+    Programmet bruker diskriminanten til å finne nullpunktene til en andregradsfunksjon.
+
+    ```python
+    from math import sqrt
+
+    a = 1
+    b = -5
+    c = 6
+
+    D = b**2 - 4*a*c
+    x1 = (-b - sqrt(D)) / (2*a)
+    x2 = (-b + sqrt(D)) / (2*a)
+
+    print(x1, x2)
+    ```
+
+    a) Hva skriver programmet ut?
+
+    b) Hvilke nullpunkter har funksjonen \\(f(x)=x^2-5x+6\\)?
+
+    c) Hvilken del av koden beregner diskriminanten?
+
+??? note "Fasit – oppgave 1.7.4"
+
+    a) \\(2.0\ 3.0\\) (Python skriver tallene som flyttall). b) Nullpunktene er \\(x=2\\) og \\(x=3\\). c) Linjen \\(D=b**2-4*a*c\\).
+
 ??? note "Fasit – oppgave 1.7.1"
 
     a) 3, 7 og 11.
