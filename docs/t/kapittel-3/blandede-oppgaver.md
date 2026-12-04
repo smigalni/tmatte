@@ -1,10 +1,10 @@
 <a id="delkapittel-3-10"></a>
 
-# Blandede oppgaver – funksjoner
+# 3.13 Blandede oppgaver – funksjoner – funksjoner
 
 ## Oppgaver
 
-!!! question "Oppgave 3.10.1 – Fra uttrykk til graf"
+!!! question "Oppgave 3.13.1 – Fra uttrykk til graf"
 
     Gitt funksjonene
 
@@ -22,7 +22,7 @@
 
     e) Finn nullpunktene til hver funksjon.
 
-!!! question "Oppgave 3.10.2 – Fra graf til uttrykk"
+!!! question "Oppgave 3.13.2 – Fra graf til uttrykk"
 
     En parabel har nullpunktene \(-1\) og \(3\), og går gjennom \((0,-6)\).
 
@@ -34,7 +34,7 @@
 
     d) Finn bunnpunktet.
 
-!!! question "Oppgave 3.10.3 – Tredjegrad med parameter"
+!!! question "Oppgave 3.13.3 – Tredjegrad med parameter"
 
     En tredjegradsfunksjon er gitt ved
 
@@ -50,7 +50,7 @@
 
     d) Forklar hvorfor faktorisering er nyttig når vi skal skissere grafen.
 
-!!! question "Oppgave 3.10.4 – Undersøk en modell"
+!!! question "Oppgave 3.13.4 – Undersøk en modell"
 
     En bedrift beskriver overskuddet sitt med modellen
 
