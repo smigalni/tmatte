@@ -1186,7 +1186,71 @@ En god problemløser velger den representasjonen som gjør oppgaven enklest. Noe
 
     e) Forklar hvorfor modellen bare bør brukes for relevante, ikke-negative produksjonsmengder.
 
-## 11. Oppsummering
+## 11. Målrettet trening: definisjonsmengde, parameter og funksjonsuttrykk
+
+Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller svarene ved å sette dem inn i de opprinnelige opplysningene.
+
+!!! question "Oppgave 3.11.1 – Definisjonsmengde og verdimengde"
+
+    En funksjon er gitt ved
+
+    \[
+    f(x)=-(x-2)^2+7.
+    \]
+
+    a) Bestem definisjonsmengden.
+
+    b) Bestem verdimengden.
+
+    c) Forklar hvordan du kan lese verdimengden fra grafen.
+
+!!! question "Oppgave 3.11.2 – Finn funksjonsuttrykket fra grafopplysninger"
+
+    Grafen til en andregradsfunksjon har bunnpunkt \((1,-4)\) og går gjennom \((3,4)\).
+
+    a) Skriv funksjonen på ekstremalform.
+
+    b) Bestem funksjonsuttrykket.
+
+    c) Skriv svaret på standardform.
+
+!!! question "Oppgave 3.11.3 – Parameter og nøyaktig én løsning"
+
+    Finn verdiene av \(b\) som gjør at likningen
+
+    \[
+    2x^2+bx+8=0
+    \]
+
+    har nøyaktig én reell løsning.
+
+!!! question "Oppgave 3.11.4 – Bevis y-verdien til ekstremalpunktet"
+
+    Gitt
+
+    \[
+    f(x)=ax^2+bx+c,\qquad a\ne0.
+    \]
+
+    Vis ved å sette ekstremalpunktets x-koordinat inn i funksjonen at y-verdien er
+
+    \[
+    y_E=c-\frac{b^2}{4a}.
+    \]
+
+!!! question "Oppgave 3.11.5 – Bestem parametere i en tredjegradsfunksjon"
+
+    En funksjon er gitt ved
+
+    \[
+    f(x)=2x^3-bx+d.
+    \]
+
+    Grafen går gjennom punktene \((1,3)\) og \((2,10)\).
+
+    Bestem \(b\) og \(d\). Vis hvordan du lager og løser et likningssystem.
+
+## 12. Oppsummering
 
 !!! important "Dette bør du kunne"
 
@@ -1208,7 +1272,7 @@ En god problemløser velger den representasjonen som gjør oppgaven enklest. Noe
 
     **Modell:** Tolk variablene og vurder hvilket område modellen er gyldig i.
 
-## 12. Fasit
+## 13. Fasit
 
 ??? note "Fasit – oppgave 3.1.1"
 
@@ -1356,6 +1420,32 @@ En god problemløser velger den representasjonen som gjør oppgaven enklest. Noe
 ??? note "Fasit – oppgave 3.10.3"
 
     a) \(x^3-4x+a x^2-4a=(x^2-4)(x+a)\). b) \(x=-a\) er nullpunkt. c) \(x=-2\) og \(x=2\). d) Faktorene gir nullpunktene direkte.
+
+??? note "Fasit – oppgave 3.11.1"
+
+    a) \\(D_f=\mathbb R\\). b) \\(V_f=\langle-\infty,7]\\). c) Parabelen vender nedover og har toppunkt \\((2,7)\\), så ingen funksjonsverdi er større enn 7.
+
+??? note "Fasit – oppgave 3.11.2"
+
+    a) \\(f(x)=a(x-1)^2-4\\). b) \\(4=4a-4\\), altså \\(a=2\\). c) \\(f(x)=2(x-1)^2-4=2x^2-4x-2\\).
+
+??? note "Fasit – oppgave 3.11.3"
+
+    Nøyaktig én reell løsning krever \\(D=0\\). Dermed \\(b^2-4\cdot2\cdot8=0\\), så \\(b^2=64\\) og \\(b=\pm8\\).
+
+??? note "Fasit – oppgave 3.11.4"
+
+    Ekstremalpunktets x-koordinat er \\(x_E=-\frac{b}{2a}\\). Sett inn:
+
+    \[
+    y_E=a\left(-\frac{b}{2a}\right)^2+b\left(-\frac{b}{2a}\right)+c
+    =\frac{b^2}{4a}-\frac{b^2}{2a}+c
+    =c-\frac{b^2}{4a}.
+    \]
+
+??? note "Fasit – oppgave 3.11.5"
+
+    Punktene gir \\(2-b+d=3\\) og \\(16-2b+d=10\\). Altså \(-b+d=1\\) og \(-2b+d=-6\\). Subtraksjon gir \(b=7\\), og deretter \(d=8\\).
 
 ??? note "Fasit – oppgave 3.10.4"
 
