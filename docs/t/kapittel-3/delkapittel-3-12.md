@@ -23,7 +23,7 @@
     **Modell:** Tolk variablene og vurder hvilket område modellen er gyldig i.
 
 
-## Før du går videre
+### Før du går videre
 
 - [ ] Jeg kan regne ut \(f(x)\) når \(x\) er gitt.
 - [ ] Jeg kan lese av \(x\) når funksjonsverdien \(y\) er gitt, også når det finnes flere svar.
