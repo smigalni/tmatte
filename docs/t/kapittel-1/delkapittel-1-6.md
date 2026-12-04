@@ -66,6 +66,25 @@ Dette gir formelen
 T_n=\frac{n(n+1)}2.
 \]
 
+Formelen kan også forstås grafisk. To like trekantfigurer kan settes sammen til et rektangel med \(n\) rader og \(n+1\) kolonner. Rektangelet har \(n(n+1)\) prikker, så én trekant har halvparten:
+\[
+T_n=\frac{n(n+1)}2.
+\]
+
+<figure>
+  <svg viewBox="0 0 360 190" role="img" aria-label="To like trekantfigurer settes sammen til et rektangel med fire rader og fem kolonner. Hver trekant har ti prikker, og rektangelet har tjue.">
+    <g fill="#2563a6">
+      <circle cx="55" cy="35" r="6"/><circle cx="95" cy="35" r="6"/><circle cx="135" cy="35" r="6"/><circle cx="175" cy="35" r="6"/><circle cx="215" cy="35" r="6"/>
+      <circle cx="55" cy="70" r="6"/><circle cx="95" cy="70" r="6"/><circle cx="135" cy="70" r="6"/><circle cx="175" cy="70" r="6"/><circle cx="215" cy="70" r="6"/>
+      <circle cx="55" cy="105" r="6"/><circle cx="95" cy="105" r="6"/><circle cx="135" cy="105" r="6"/><circle cx="175" cy="105" r="6"/><circle cx="215" cy="105" r="6"/>
+      <circle cx="55" cy="140" r="6"/><circle cx="95" cy="140" r="6"/><circle cx="135" cy="140" r="6"/><circle cx="175" cy="140" r="6"/><circle cx="215" cy="140" r="6"/>
+    </g>
+    <path d="M35 15L235 160" stroke="#b45309" stroke-width="3" stroke-dasharray="5 4"/>
+    <g font-family="Arial,sans-serif" font-size="13" fill="currentColor"><text x="250" y="75">n rader</text><text x="250" y="95">n + 1</text><text x="250" y="115">kolonner</text></g>
+  </svg>
+  <figcaption>Figur 1.6.4. To like trekanttallfigurer gir et rektangel med dobbelt så mange prikker.</figcaption>
+</figure>
+
 Kvadrattallene er
 
 <figure>
