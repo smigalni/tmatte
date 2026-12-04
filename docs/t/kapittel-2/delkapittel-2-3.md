@@ -23,6 +23,25 @@ Kvadratsetningene gjør det mulig å gange parenteser raskt og sikkert. Du bør 
     (a+b)(a-b)=a^2-b^2
     \]
 
+### Grafisk bevis med areal
+
+Se på et kvadrat med sidelengde \(a+b\). Det store arealet er \((a+b)^2\). Når vi deler sidene i lengder \(a\) og \(b\), deles kvadratet i fire deler: et kvadrat med areal \(a^2\), to rektangler med areal \(ab\) hver, og et kvadrat med areal \(b^2\).
+
+<figure>
+  <svg viewBox="0 0 360 300" role="img" aria-label="Kvadrat med sidelengde a pluss b delt i fire deler: a kvadrat, to rektangler ab og b kvadrat.">
+    <rect x="55" y="35" width="220" height="220" fill="#eef2ff" stroke="#283593" stroke-width="3"/>
+    <rect x="55" y="35" width="145" height="145" fill="#c7d2fe" stroke="#283593" stroke-width="2"/>
+    <rect x="200" y="35" width="75" height="145" fill="#bfdbfe" stroke="#283593" stroke-width="2"/>
+    <rect x="55" y="180" width="145" height="75" fill="#bfdbfe" stroke="#283593" stroke-width="2"/>
+    <rect x="200" y="180" width="75" height="75" fill="#fde68a" stroke="#283593" stroke-width="2"/>
+    <g font-family="Arial,sans-serif" font-size="17" fill="#172033" text-anchor="middle"><text x="127" y="112">a²</text><text x="237" y="112">ab</text><text x="127" y="222">ab</text><text x="237" y="222">b²</text><text x="165" y="20">a + b</text><text x="165" y="280">a + b</text></g>
+    <g stroke="#283593" stroke-width="2"><path d="M55 28V35 M200 28V35 M275 28V35 M55 255V263 M200 255V263 M275 255V263"/></g>
+  </svg>
+  <figcaption>Figur 2.3.1. Arealet av hele kvadratet er summen av de fire delarealene.</figcaption>
+</figure>
+
+Dermed får vi første kvadratsetning: \((a+b)^2=a^2+ab+ab+b^2=a^2+2ab+b^2\). Bytter vi pluss til minus, blir midterleddene negative, og vi får den andre kvadratsetningen. Når vi trekker et kvadrat med side \(b\) fra et kvadrat med side \(a\), får vi konjugatsetningen: differansen av to kvadrater er produktet \((a+b)(a-b)\).
+
 ### Hvorfor kommer det et midterledd?
 
 Se på \((x+3)^2\). Det betyr \((x+3)(x+3)\), ikke bare at hvert ledd opphøyes i andre.
