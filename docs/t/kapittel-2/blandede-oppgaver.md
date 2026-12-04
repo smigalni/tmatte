@@ -1,4 +1,4 @@
-<a id="delkapittel-2-7"></a>
+# 2.7 Blandede oppgaver – algebra
 
 # 2.7 Blandede oppgaver – algebra – algebra
 
