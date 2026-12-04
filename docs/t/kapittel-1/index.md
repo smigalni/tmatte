@@ -26,7 +26,7 @@ Tall er grunnlaget for mye av matematikken. I dette kapittelet arbeider vi både
 ## Kapittelavslutning
 
 - [Fasit](fasit.md)
-- [Blandede oppgaver](blandede-oppgaver.md)
-- [Kapittelprøve](kapittelprove.md)
-- [Forberedelse til muntlig](muntlig-forberedelse.md)
-- [Formeloversikt](formeloversikt.md)
+- [1.8 Blandede oppgaver](blandede-oppgaver.md)
+- [1.9 Kapittelprøve](kapittelprove.md)
+- [1.10 Forberedelse til muntlig](muntlig-forberedelse.md)
+- [1.11 Formeloversikt](formeloversikt.md)
