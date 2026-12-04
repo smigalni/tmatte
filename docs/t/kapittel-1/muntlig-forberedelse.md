@@ -14,25 +14,25 @@ Målet er å kunne forklare begreper og metoder, ikke bare gi svar. Øv på å s
 
 ## Muntlige oppgaver
 
-!!! question "Muntlig oppgave 1 – Hvor hører tallet hjemme?"
+!!! question "Oppgave 1.10.1 – Muntlig: Hvor hører tallet hjemme?"
     Forklar plasseringen av \(( -3,\;0,\;\frac25,\;\sqrt{25},\;\sqrt3)\) i tallmengdene. Forklar hvorfor noen tall tilhører flere mengder.
 
 ??? note "Momenter i et godt svar"
     Bruk definisjonene av tallmengdene og skill mellom et tall og mengden det tilhører. Forklar at \((\sqrt{25}=5)\), mens \((\sqrt3)\) er irrasjonalt.
 
-!!! question "Muntlig oppgave 2 – Potenser og røtter"
+!!! question "Oppgave 1.10.2 – Muntlig: Potenser og røtter"
     Forklar hvorfor \((2^3\cdot2^4=2^7)\), og vis hvordan du forenkler \((\sqrt{48})\). Lag selv et eksempel som viser forskjellen på \((-3^2)\) og \(((-3)^2)\).
 
 ??? note "Momenter i et godt svar"
     Forklar multiplikasjon som gjentatt faktor, bruk \((\sqrt{48}=\sqrt{16\cdot3}=4\sqrt3)\), og vær tydelig på parenteser og regnerekkefølge.
 
-!!! question "Muntlig oppgave 3 – Fra mønster til formel"
+!!! question "Oppgave 1.10.3 – Muntlig: Fra mønster til formel"
     Beskriv en tallfølge eller et figurtall. Vis de første leddene, forklar hvordan mønsteret vokser, og utled en formel for ledd nummer \((n)\).
 
 ??? note "Momenter i et godt svar"
     En god forklaring viser konkrete trinn, beskriver hva som øker fra trinn til trinn, definerer variabelen \((n)\), og kontrollerer formelen mot minst to kjente ledd.
 
-!!! question "Muntlig oppgave 4 – Programmering som matematisk verktøy"
+!!! question "Oppgave 1.10.4 – Muntlig: Programmering som matematisk verktøy"
     Forklar hvordan en løkke kan brukes til å finne summen av de 20 første positive heltallene. Skriv eller forklar en algoritme, og vis hvordan du kontrollerer svaret.
 
 ??? note "Momenter i et godt svar"
