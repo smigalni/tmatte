@@ -65,3 +65,13 @@ Disse reglene gjelder for dette bok-repoet og skal brukes automatisk på tvers a
 - Ikke splitt eller flytt kapittelinnhold bare for å endre navigasjonen uten at dette er en eksplisitt del av oppgaven. Før og etter en slik endring skal Git-diff kontrolleres for å sikre at faginnholdet er bevart.
 - Ved review skal navigasjonen sammenlignes direkte med R-matte: hierarki, rekkefølge, synlige navn, aktiv side og enkel vei tilbake til kapitteloversikten.
 - Unntak fra denne standarden må begrunnes og dokumenteres; T-matte skal ikke få en tilfeldig, separat navigasjonsstil.
+
+## Pedagogiske regler – introdusering av symboler, begreper og notasjon
+
+- Introduser aldri et nytt matematisk symbol, begrep, forkortelse eller notasjon uten å forklare hva det betyr første gang det brukes.
+- Skriv alltid symbolnavn og betydning i ord, og vis minst ett konkret eksempel på hva symbolet representerer.
+- Når symboler uttrykker en sammenheng mellom mengder eller objekter, skal sammenhengen visualiseres når det gir bedre forståelse (for eksempel mengder som sirkler inni hverandre), og forklares med ord. En figur skal ha forklarende bildetekst og alternativ tekst.
+- Skill tydelig mellom definisjon, symbol og eksempel. Ikke anta at eleven kjenner standardnotasjon fra tidligere skoleår.
+- Definer konvensjoner eksplisitt når flere varianter finnes. For naturlige tall bruker denne boka \\(\\mathbb N=\\{1,2,3,\\ldots\\}\\) (uten null) og \\(\\mathbb N_0=\\{0,1,2,3,\\ldots\\}\\) (med null). Forklar forskjellen første gang begge er relevante.
+- Når en ny notasjon brukes i oppgaver, skal den være forklart i teorien før eleven møter den i oppgavene.
+- Ved faglig review skal vi lete aktivt etter uforklarte symboler, implisitte forkunnskaper og notasjon som brukes før den er introdusert.
