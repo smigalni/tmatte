@@ -25,10 +25,10 @@ nav = [
       { "1.6 Tallfølger og figurtall" = "t/kapittel-1/delkapittel-1-6.md" },
       { "Programmering" = "t/kapittel-1/programmering.md" },
       { "Fasit" = "t/kapittel-1/fasit.md" },
-      { "Blandede oppgaver" = "t/kapittel-1/blandede-oppgaver.md" },
-      { "Kapittelprøve" = "t/kapittel-1/kapittelprove.md" },
-      { "Forberedelse til muntlig" = "t/kapittel-1/muntlig-forberedelse.md" },
-      { "Formeloversikt" = "t/kapittel-1/formeloversikt.md" }
+      { "1.8 Blandede oppgaver" = "t/kapittel-1/blandede-oppgaver.md" },
+      { "1.9 Kapittelprøve" = "t/kapittel-1/kapittelprove.md" },
+      { "1.10 Forberedelse til muntlig" = "t/kapittel-1/muntlig-forberedelse.md" },
+      { "1.11 Formeloversikt" = "t/kapittel-1/formeloversikt.md" }
     ] },
     { "Kapittel 2 – Algebra" = [
       { "Kapitteloversikt" = "t/kapittel-2/index.md" },
@@ -39,10 +39,10 @@ nav = [
       { "2.5 Algebraiske brøkuttrykk" = "t/kapittel-2/delkapittel-2-5.md" },
       { "2.6 Likninger og faktorisering" = "t/kapittel-2/delkapittel-2-6.md" },
       { "Fasit" = "t/kapittel-2/fasit.md" },
-      { "Blandede oppgaver" = "t/kapittel-2/blandede-oppgaver.md" },
-      { "Kapittelprøve" = "t/kapittel-2/kapittelprove.md" },
-      { "Forberedelse til muntlig" = "t/kapittel-2/muntlig-forberedelse.md" },
-      { "Formeloversikt" = "t/kapittel-2/formeloversikt.md" }
+      { "2.7 Blandede oppgaver" = "t/kapittel-2/blandede-oppgaver.md" },
+      { "2.8 Kapittelprøve" = "t/kapittel-2/kapittelprove.md" },
+      { "2.9 Forberedelse til muntlig" = "t/kapittel-2/muntlig-forberedelse.md" },
+      { "2.10 Formeloversikt" = "t/kapittel-2/formeloversikt.md" }
     ] },
     { "Kapittel 3 – Funksjoner" = [
       { "Kapitteloversikt" = "t/kapittel-3/index.md" },
@@ -59,10 +59,10 @@ nav = [
       { "3.11 Målrettet trening: definisjonsmengde, parameter og funksjonsuttrykk" = "t/kapittel-3/delkapittel-3-11.md" },
       { "3.12 Oppsummering" = "t/kapittel-3/delkapittel-3-12.md" },
       { "Fasit" = "t/kapittel-3/fasit.md" },
-      { "Blandede oppgaver" = "t/kapittel-3/blandede-oppgaver.md" },
-      { "Kapittelprøve" = "t/kapittel-3/kapittelprove.md" },
-      { "Forberedelse til muntlig" = "t/kapittel-3/muntlig-forberedelse.md" },
-      { "Formeloversikt" = "t/kapittel-3/formeloversikt.md" }
+      { "3.13 Blandede oppgaver" = "t/kapittel-3/blandede-oppgaver.md" },
+      { "3.14 Kapittelprøve" = "t/kapittel-3/kapittelprove.md" },
+      { "3.15 Forberedelse til muntlig" = "t/kapittel-3/muntlig-forberedelse.md" },
+      { "3.16 Formeloversikt" = "t/kapittel-3/formeloversikt.md" }
     ] },
     { "Udir- og eksamenskontroll" = "t/kontroll-kapittel-3-udir-eksamen.md" }
   ] }
