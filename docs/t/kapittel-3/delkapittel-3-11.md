@@ -65,3 +65,55 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
     Grafen går gjennom punktene \((1,3)\) og \((2,10)\).
 
     Bestem \(b\) og \(d\). Vis hvordan du lager og løser et likningssystem.
+
+!!! question "Oppgave 3.11.6 – Parameter og stigningstall mellom to punkter"
+
+    Gitt funksjonen
+
+    \[
+    f(x)=x^2+bx-7,
+    \]
+
+    der (b) er en ukjent konstant.
+
+    En rett linje skjærer grafen til (f) når (x=-4) og (x=2). Stigningstallet til linjen er 4.
+
+    Bestem verdien av (b). Vis framgangsmåten.
+
+??? note "Fasit – oppgave 3.11.6"
+
+    Linjen går gjennom punktene ((-4,f(-4))) og ((2,f(2))). Vi bruker stigningstallet mellom disse punktene:
+
+    \[
+    4=\frac{f(2)-f(-4)}{2-(-4)}.
+    \]
+
+    Først finner vi funksjonsverdiene:
+
+    \[
+    f(2)=2^2+2b-7=2b-3,
+    \]
+
+    \[
+    f(-4)=(-4)^2-4b-7=9-4b.
+    \]
+
+    Setter vi dette inn, får vi
+
+    \[
+    4=\frac{(2b-3)-(9-4b)}{6}
+    =\frac{6b-12}{6}=b-2.
+    \]
+
+    Dermed er (b=6).
+
+    **Kontroll:** Når (b=6), er (f(2)=9) og (f(-4)=-15). Stigningstallet blir
+
+    \[
+    \frac{9-(-15)}{2-(-4)}=\frac{24}{6}=4.
+    \]
+
+    __Svar:__ \(\underline{\underline{b=6}}\).
+
+    Linjen gjennom to punkter på grafen kalles en sekant. Her bruker vi gjennomsnittlig vekstfart mellom punktene, ikke den deriverte.
+
