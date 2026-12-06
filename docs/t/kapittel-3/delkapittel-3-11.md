@@ -74,15 +74,15 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
     f(x)=x^2+bx-7,
     \]
 
-    der (b) er en ukjent konstant.
+    der \(b\) er en ukjent konstant.
 
-    En rett linje skjærer grafen til (f) når (x=-4) og (x=2). Stigningstallet til linjen er 4.
+    En rett linje skjærer grafen til \(f\) når \(x=-4\) og \(x=2\). Stigningstallet til linjen er 4.
 
-    Bestem verdien av (b). Vis framgangsmåten.
+    Bestem verdien av \(b\). Vis framgangsmåten.
 
 ??? note "Fasit – oppgave 3.11.6"
 
-    Linjen går gjennom punktene ((-4,f(-4))) og ((2,f(2))). Vi bruker stigningstallet mellom disse punktene:
+    Linjen går gjennom punktene \((-4,f(-4))\) og \((2,f(2)). Vi bruker stigningstallet mellom disse punktene:
 
     \[
     4=\frac{f(2)-f(-4)}{2-(-4)}.
@@ -105,9 +105,9 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
     =\frac{6b-12}{6}=b-2.
     \]
 
-    Dermed er (b=6).
+    Dermed er \(b=6\).
 
-    **Kontroll:** Når (b=6), er (f(2)=9) og (f(-4)=-15). Stigningstallet blir
+    **Kontroll:** Når \(b=6\), er \(f(2)=9\) og \(f(-4)=-15\). Stigningstallet blir
 
     \[
     \frac{9-(-15)}{2-(-4)}=\frac{24}{6}=4.
