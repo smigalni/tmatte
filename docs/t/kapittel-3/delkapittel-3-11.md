@@ -82,7 +82,7 @@ Oppgavene samler flere sentrale ferdigheter. Vis framgangsmåte, og kontroller s
 
 ??? note "Fasit – oppgave 3.11.6"
 
-    Linjen går gjennom punktene \((-4,f(-4))\) og \((2,f(2)). Vi bruker stigningstallet mellom disse punktene:
+    Linjen går gjennom punktene \((-4,f(-4))\) og \((2,f(2))\). Vi bruker stigningstallet mellom disse punktene:
 
     \[
     4=\frac{f(2)-f(-4)}{2-(-4)}.
